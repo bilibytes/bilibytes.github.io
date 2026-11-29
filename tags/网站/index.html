@@ -10,20 +10,17 @@
     <link rel="alternate" type="application/rss+xml" href="https://www.dayday.plus//index.xml" title="DayDay.Plus">
 
     
-  
-
-
 
 
     <meta property="og:url" content="https://www.dayday.plus/tags/%E7%BD%91%E7%AB%99/">
-  <meta property="og:site_name" content="DayDay.Plus">
-  <meta property="og:title" content="网站">
-  <meta property="og:locale" content="zh">
-  <meta property="og:type" content="website">
+	<meta property="og:site_name" content="DayDay.Plus">
+	<meta property="og:title" content="网站">
+	<meta property="og:locale" content="zh">
+	<meta property="og:type" content="website">
 
 
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="网站">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="网站">
 
     <link rel="icon" href="/images/avatar.png" sizes="16x16">
 
@@ -37,7 +34,7 @@
     
     
     
-    <link rel="stylesheet" href="/css/main.min.ec28f09e946fc0df77c187fcd0d0ebde58fca6de8efb8e1620f3d45c32d4da88.css" integrity="sha256-7CjwnpRvwN93wYf80NDr3lj8pt6O&#43;44WIPPUXDLU2og=" crossorigin="anonymous" media="screen" />
+    <link rel="stylesheet" href="/css/main.min.adda7110b0ecc29c1339eb577c1d7f1c812d7f7a443ce700537aa44121df68ea.css" integrity="sha256-rdpxELDswpwTOetXfB1/HIEtf3pEPOcAU3qkQSHfaOo=" crossorigin="anonymous" media="screen" />
     
 
 
@@ -45,7 +42,7 @@
     <link rel="stylesheet" href="/scss/highlight/github-dark.min.min.66034289ee9a113219a2c4aae0a8bd2095ab255c832a42efcf5863f10814e7a1.css" />
 
     
-    <script src="/js/highlight.min.min.c607d6febd16934a82eb61d3a896ed9d869f54373cc63ce95864ed5488fe3128.js"></script>
+    <script src="/js/highlight.min.min.65a3017a8aabe1f9330e70527075c8d51bc9634d5cac35077af03588c1df8078.js"></script>
     <script>hljs.highlightAll();</script>
 
     </head>
@@ -138,11 +135,12 @@ img {
           <h3><a href="/blog/2025-12-12-%E6%8D%A2%E5%9B%9E%E5%88%B0wordpress/">换回到WordPress</a></h3>
           <p>
   <small>
-    December 11, 2025&nbsp;· 258 words&nbsp;· One minute</small>
+    2025年12月11日&nbsp;· 258 字&nbsp;· 1 分钟</small>
 
   
 <p>.
-          &mdash;最新更新：又换回到Hugo了，主要原因还是国内主机的备案问题 = = 之前一直将网站托管到Github Pages上，可是每次都需要在 
+          <p>&mdash;最新更新：又换回到Hugo了，主要原因还是国内主机的备案问题  = =</p>
+<p>之前一直将网站托管到Github Pages上，可是每次都需要在已经搭建环境的电脑上git push一下，导致写博客的时候很不方便。同时，github服务器国内连接不是很稳定，偶尔会变得很慢。</p> 
         </div>
       </article>
       
@@ -151,11 +149,177 @@ img {
           <h3><a href="/tech/2024-08-30-hugo%E5%8D%9A%E5%AE%A2%E4%B8%80%E9%94%AE%E8%87%AA%E5%8A%A8%E9%83%A8%E7%BD%B2%E4%BB%A5%E5%8F%8A%E6%9C%AC%E5%9C%B0%E5%A4%87%E4%BB%BD/"> Hugo博客一建自动部署以及本地备份</a></h3>
           <p>
   <small>
-    August 30, 2024&nbsp;· 442 words&nbsp;· One minute</small>
+    2024年8月30日&nbsp;· 442 字&nbsp;· 1 分钟</small>
 
   
 <p>.
-          find ./bilibytes.github.io -mindepth 1 ! -name &#34;.git&#34; ! -name &#34;CNAME&#34; ! -path &#34;./bilibytes.github.io .git/*&#34; -exec rm -rf {} + python3 backup_website_in_html.py hugo cd bilibytes.github.io git init git remote add origin https://github.com/bilibytes/bilibytes.github.io.git git add . git commit -m &#34;$(date)&#34; git pull --rebase origin main git push --set-upstream origin main import os import re import markdown import requests from pathlib import Path import shutil import yaml from urllib.parse import urlparse def extract_metadata_and_content(markdown_content): 
+          <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-shell" data-lang="shell"><span style="display:flex;"><span>find ./bilibytes.github.io -mindepth <span style="color:#ae81ff">1</span> ! -name <span style="color:#e6db74">&#34;.git&#34;</span> ! -name <span style="color:#e6db74">&#34;CNAME&#34;</span> ! -path <span style="color:#e6db74">&#34;./bilibytes.github.io .git/*&#34;</span> -exec rm -rf <span style="color:#f92672">{}</span> +
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>python3 backup_website_in_html.py
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>hugo
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>cd bilibytes.github.io
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>git init
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>git remote add origin https://github.com/bilibytes/bilibytes.github.io.git
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>git add .
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>git commit -m <span style="color:#e6db74">&#34;</span><span style="color:#66d9ef">$(</span>date<span style="color:#66d9ef">)</span><span style="color:#e6db74">&#34;</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>git pull --rebase origin main
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>git push --set-upstream origin main
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">import</span> os
+</span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> re
+</span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> markdown
+</span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> requests
+</span></span><span style="display:flex;"><span><span style="color:#f92672">from</span> pathlib <span style="color:#f92672">import</span> Path
+</span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> shutil
+</span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> yaml
+</span></span><span style="display:flex;"><span><span style="color:#f92672">from</span> urllib.parse <span style="color:#f92672">import</span> urlparse
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">extract_metadata_and_content</span>(markdown_content):
+</span></span><span style="display:flex;"><span>    metadata <span style="color:#f92672">=</span> {}
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">match</span> <span style="color:#f92672">=</span> re<span style="color:#f92672">.</span><span style="color:#66d9ef">match</span>(<span style="color:#e6db74">r</span><span style="color:#e6db74">&#39;^---\n([\s\S]+?)\n---\n([\s\S]*)&#39;</span>, markdown_content)
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">if</span> <span style="color:#66d9ef">match</span>:
+</span></span><span style="display:flex;"><span>        metadata <span style="color:#f92672">=</span> yaml<span style="color:#f92672">.</span>safe_load(<span style="color:#66d9ef">match</span><span style="color:#f92672">.</span>group(<span style="color:#ae81ff">1</span>))
+</span></span><span style="display:flex;"><span>        content <span style="color:#f92672">=</span> <span style="color:#66d9ef">match</span><span style="color:#f92672">.</span>group(<span style="color:#ae81ff">2</span>)
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">return</span> metadata, content
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> {}, markdown_content
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">extract_content_after_title</span>(markdown_content):
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">match</span> <span style="color:#f92672">=</span> re<span style="color:#f92672">.</span>search(<span style="color:#e6db74">r</span><span style="color:#e6db74">&#39;(?:^|\n)#+\s+(.+?)(?:\n|$)([\s\S]*)&#39;</span>, markdown_content)
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">if</span> <span style="color:#66d9ef">match</span>:
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">return</span> <span style="color:#66d9ef">match</span><span style="color:#f92672">.</span>group(<span style="color:#ae81ff">2</span>)
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> markdown_content
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">download_image</span>(image_url, images_folder, retries<span style="color:#f92672">=</span><span style="color:#ae81ff">3</span>):
+</span></span><span style="display:flex;"><span>    parsed_url <span style="color:#f92672">=</span> urlparse(image_url)
+</span></span><span style="display:flex;"><span>    image_name <span style="color:#f92672">=</span> os<span style="color:#f92672">.</span>path<span style="color:#f92672">.</span>basename(parsed_url<span style="color:#f92672">.</span>path)
+</span></span><span style="display:flex;"><span>    local_image_path <span style="color:#f92672">=</span> os<span style="color:#f92672">.</span>path<span style="color:#f92672">.</span>join(images_folder, image_name)
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">if</span> parsed_url<span style="color:#f92672">.</span>scheme <span style="color:#f92672">in</span> (<span style="color:#e6db74">&#39;http&#39;</span>, <span style="color:#e6db74">&#39;https&#39;</span>):
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">for</span> attempt <span style="color:#f92672">in</span> range(retries):
+</span></span><span style="display:flex;"><span>            <span style="color:#66d9ef">try</span>:
+</span></span><span style="display:flex;"><span>                response <span style="color:#f92672">=</span> requests<span style="color:#f92672">.</span>get(image_url, stream<span style="color:#f92672">=</span><span style="color:#66d9ef">True</span>, timeout<span style="color:#f92672">=</span><span style="color:#ae81ff">5</span>)
+</span></span><span style="display:flex;"><span>                <span style="color:#66d9ef">if</span> response<span style="color:#f92672">.</span>status_code <span style="color:#f92672">==</span> <span style="color:#ae81ff">200</span>:
+</span></span><span style="display:flex;"><span>                    <span style="color:#66d9ef">with</span> open(local_image_path, <span style="color:#e6db74">&#39;wb&#39;</span>) <span style="color:#66d9ef">as</span> out_file:
+</span></span><span style="display:flex;"><span>                        shutil<span style="color:#f92672">.</span>copyfileobj(response<span style="color:#f92672">.</span>raw, out_file)
+</span></span><span style="display:flex;"><span>                    <span style="color:#66d9ef">break</span>
+</span></span><span style="display:flex;"><span>            <span style="color:#66d9ef">except</span> requests<span style="color:#f92672">.</span>exceptions<span style="color:#f92672">.</span>RequestException <span style="color:#66d9ef">as</span> e:
+</span></span><span style="display:flex;"><span>                print(<span style="color:#e6db74">f</span><span style="color:#e6db74">&#34;Attempt </span><span style="color:#e6db74">{</span>attempt <span style="color:#f92672">+</span> <span style="color:#ae81ff">1</span><span style="color:#e6db74">}</span><span style="color:#e6db74"> failed to download </span><span style="color:#e6db74">{</span>image_url<span style="color:#e6db74">}</span><span style="color:#e6db74">: </span><span style="color:#e6db74">{</span>e<span style="color:#e6db74">}</span><span style="color:#e6db74">&#34;</span>)
+</span></span><span style="display:flex;"><span>            <span style="color:#66d9ef">if</span> attempt <span style="color:#f92672">==</span> retries <span style="color:#f92672">-</span> <span style="color:#ae81ff">1</span>:
+</span></span><span style="display:flex;"><span>                print(<span style="color:#e6db74">f</span><span style="color:#e6db74">&#34;Failed to download image after </span><span style="color:#e6db74">{</span>retries<span style="color:#e6db74">}</span><span style="color:#e6db74"> attempts: </span><span style="color:#e6db74">{</span>image_url<span style="color:#e6db74">}</span><span style="color:#e6db74">&#34;</span>)
+</span></span><span style="display:flex;"><span>                <span style="color:#66d9ef">return</span> <span style="color:#66d9ef">None</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">else</span>:
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">if</span> os<span style="color:#f92672">.</span>path<span style="color:#f92672">.</span>exists(image_url):
+</span></span><span style="display:flex;"><span>            shutil<span style="color:#f92672">.</span>copy(image_url, local_image_path)
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">else</span>:
+</span></span><span style="display:flex;"><span>            print(<span style="color:#e6db74">f</span><span style="color:#e6db74">&#34;Local image not found: </span><span style="color:#e6db74">{</span>image_url<span style="color:#e6db74">}</span><span style="color:#e6db74">&#34;</span>)
+</span></span><span style="display:flex;"><span>            <span style="color:#66d9ef">return</span> <span style="color:#66d9ef">None</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> os<span style="color:#f92672">.</span>path<span style="color:#f92672">.</span>join(<span style="color:#e6db74">&#39;html_images_local&#39;</span>, image_name)
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">update_image_paths</span>(html_content, input_folder, images_folder):
+</span></span><span style="display:flex;"><span>    img_tags <span style="color:#f92672">=</span> re<span style="color:#f92672">.</span>findall(<span style="color:#e6db74">r</span><span style="color:#e6db74">&#39;&lt;img[^&gt;]+src=&#34;([^&#34;&gt;]+)&#34;&#39;</span>, html_content)
+</span></span><span style="display:flex;"><span>    
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">for</span> img_path <span style="color:#f92672">in</span> img_tags:
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">if</span> <span style="color:#f92672">not</span> urlparse(img_path)<span style="color:#f92672">.</span>scheme:
+</span></span><span style="display:flex;"><span>            img_path <span style="color:#f92672">=</span> os<span style="color:#f92672">.</span>path<span style="color:#f92672">.</span>join(input_folder, img_path)
+</span></span><span style="display:flex;"><span>        
+</span></span><span style="display:flex;"><span>        local_img_path <span style="color:#f92672">=</span> download_image(img_path, images_folder)
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">if</span> local_img_path:
+</span></span><span style="display:flex;"><span>            html_content <span style="color:#f92672">=</span> html_content<span style="color:#f92672">.</span>replace(img_path, local_img_path)
+</span></span><span style="display:flex;"><span>    
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> html_content
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">markdown_to_html</span>(markdown_content, input_folder, output_folder):
+</span></span><span style="display:flex;"><span>    metadata, content <span style="color:#f92672">=</span> extract_metadata_and_content(markdown_content)
+</span></span><span style="display:flex;"><span>    content_to_convert <span style="color:#f92672">=</span> extract_content_after_title(content)
+</span></span><span style="display:flex;"><span>    html_content <span style="color:#f92672">=</span> markdown<span style="color:#f92672">.</span>markdown(content_to_convert, extensions<span style="color:#f92672">=</span>[<span style="color:#e6db74">&#39;fenced_code&#39;</span>, <span style="color:#e6db74">&#39;tables&#39;</span>])
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">if</span> <span style="color:#e6db74">&#39;title&#39;</span> <span style="color:#f92672">in</span> metadata:
+</span></span><span style="display:flex;"><span>        title_html <span style="color:#f92672">=</span> <span style="color:#e6db74">f</span><span style="color:#e6db74">&#34;&lt;h1&gt;</span><span style="color:#e6db74">{</span>metadata[<span style="color:#e6db74">&#39;title&#39;</span>]<span style="color:#e6db74">}</span><span style="color:#e6db74">&lt;/h1&gt;</span><span style="color:#ae81ff">\n</span><span style="color:#e6db74">&#34;</span>
+</span></span><span style="display:flex;"><span>        html_content <span style="color:#f92672">=</span> title_html <span style="color:#f92672">+</span> html_content
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>    images_folder <span style="color:#f92672">=</span> os<span style="color:#f92672">.</span>path<span style="color:#f92672">.</span>join(output_folder, <span style="color:#e6db74">&#39;html_images_local&#39;</span>)
+</span></span><span style="display:flex;"><span>    os<span style="color:#f92672">.</span>makedirs(images_folder, exist_ok<span style="color:#f92672">=</span><span style="color:#66d9ef">True</span>)
+</span></span><span style="display:flex;"><span>    
+</span></span><span style="display:flex;"><span>    html_content <span style="color:#f92672">=</span> update_image_paths(html_content, input_folder, images_folder)
+</span></span><span style="display:flex;"><span>    html_with_style <span style="color:#f92672">=</span> add_css_styles(html_content)
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> html_with_style
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">add_css_styles</span>(html_content):
+</span></span><span style="display:flex;"><span>    style <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;&#39;&#39;
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">    &lt;style&gt;
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">        body {
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">            font-family: Arial, sans-serif;
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">            line-height: 1.6;
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">            margin: 20px;
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">            max-width: 800px;
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">            margin-left: auto;
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">            margin-right: auto;
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">        }
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">        img {
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">            max-width: 100%;
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">            height: auto;
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">            display: block;
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">            margin: 10px 0;
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">        }
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">        pre {
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">            background-color: #f4f4f4;
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">            padding: 10px;
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">            border-radius: 5px;
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">            overflow-x: auto;
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">        }
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">        code {
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">            font-family: monospace;
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">            background-color: #f4f4f4;
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">            padding: 2px 4px;
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">            border-radius: 3px;
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">        }
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">        h1, h2, h3, h4, h5, h6 {
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">            color: #333;
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">        }
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">        p {
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">            margin: 10px 0;
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">        }
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">    &lt;/style&gt;
+</span></span></span><span style="display:flex;"><span><span style="color:#e6db74">    &#39;&#39;&#39;</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> <span style="color:#e6db74">f</span><span style="color:#e6db74">&#34;&lt;html&gt;&lt;head&gt;</span><span style="color:#e6db74">{</span>style<span style="color:#e6db74">}</span><span style="color:#e6db74">&lt;/head&gt;&lt;body&gt;</span><span style="color:#e6db74">{</span>html_content<span style="color:#e6db74">}</span><span style="color:#e6db74">&lt;/body&gt;&lt;/html&gt;&#34;</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">process_markdown_files</span>(input_folder, output_folder):
+</span></span><span style="display:flex;"><span>    os<span style="color:#f92672">.</span>makedirs(output_folder, exist_ok<span style="color:#f92672">=</span><span style="color:#66d9ef">True</span>)
+</span></span><span style="display:flex;"><span>    
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">for</span> md_file <span style="color:#f92672">in</span> Path(input_folder)<span style="color:#f92672">.</span>rglob(<span style="color:#e6db74">&#39;*.md&#39;</span>):
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">with</span> open(md_file, <span style="color:#e6db74">&#39;r&#39;</span>, encoding<span style="color:#f92672">=</span><span style="color:#e6db74">&#39;utf-8&#39;</span>) <span style="color:#66d9ef">as</span> file:
+</span></span><span style="display:flex;"><span>            markdown_content <span style="color:#f92672">=</span> file<span style="color:#f92672">.</span>read()
+</span></span><span style="display:flex;"><span>        
+</span></span><span style="display:flex;"><span>        html_content <span style="color:#f92672">=</span> markdown_to_html(markdown_content, input_folder, output_folder)
+</span></span><span style="display:flex;"><span>        
+</span></span><span style="display:flex;"><span>        output_file <span style="color:#f92672">=</span> Path(output_folder) <span style="color:#f92672">/</span> (md_file<span style="color:#f92672">.</span>stem <span style="color:#f92672">+</span> <span style="color:#e6db74">&#39;.html&#39;</span>)
+</span></span><span style="display:flex;"><span>        
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">with</span> open(output_file, <span style="color:#e6db74">&#39;w&#39;</span>, encoding<span style="color:#f92672">=</span><span style="color:#e6db74">&#39;utf-8&#39;</span>) <span style="color:#66d9ef">as</span> file:
+</span></span><span style="display:flex;"><span>            file<span style="color:#f92672">.</span>write(html_content)
+</span></span><span style="display:flex;"><span>        
+</span></span><span style="display:flex;"><span>        print(<span style="color:#e6db74">f</span><span style="color:#e6db74">&#34;Generated HTML: </span><span style="color:#e6db74">{</span>output_file<span style="color:#e6db74">}</span><span style="color:#e6db74">&#34;</span>)
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># Set the input folder containing markdown files</span>
+</span></span><span style="display:flex;"><span>input_folder_blog <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;./content/blog&#39;</span>
+</span></span><span style="display:flex;"><span>input_folder_tech <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;./content/tech&#39;</span>
+</span></span><span style="display:flex;"><span>input_folder_writings <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;./content/writings&#39;</span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># Set the output folder where HTML files and images will be saved</span>
+</span></span><span style="display:flex;"><span>output_folder <span style="color:#f92672">=</span> <span style="color:#e6db74">&#39;./Backup_in_HTML&#39;</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># Convert all markdown files to HTML</span>
+</span></span><span style="display:flex;"><span>process_markdown_files(input_folder_blog, output_folder)
+</span></span><span style="display:flex;"><span>process_markdown_files(input_folder_tech, output_folder)
+</span></span><span style="display:flex;"><span>process_markdown_files(input_folder_writings, output_folder)
+</span></span></code></pre></div><p>（2024.08.30 苏黎世）</p> 
         </div>
       </article>
       
@@ -164,11 +328,11 @@ img {
           <h3><a href="/blog/2023-06-07-%E6%8D%A2%E6%96%B0%E4%B8%BB%E6%9C%BA%E5%92%8C%E5%9F%9F%E5%90%8D/">主机到期，换新主机和域名，并且有了新的开始！ </a></h3>
           <p>
   <small>
-    June 7, 2023&nbsp;· 449 words&nbsp;· One minute</small>
+    2023年6月7日&nbsp;· 449 字&nbsp;· 1 分钟</small>
 
   
 <p>.
-          之前的主机实在西部数码购买的最便宜的虚拟主机，最近准备续费。钱都已经交了(买两年送一年，一共一百多元)，突然发现要再添加一个紧急联系人的手机 
+          <p>之前的主机实在西部数码购买的最便宜的虚拟主机，最近准备续费。钱都已经交了(买两年送一年，一共一百多元)，突然发现要再添加一个紧急联系人的手机号来更新备案。这个手机号要用来接收验证码，而且备案后还会（有几率）被抽查&hellip;&hellip; 怎么说呢，感觉很麻烦而且不太舒服吧，毕竟自己做博客就是玩一玩，不想牵扯到现实中的另一个人的说&hellip;&hellip;</p> 
         </div>
       </article>
       
@@ -177,11 +341,11 @@ img {
           <h3><a href="/blog/2022-04-27-%E8%B4%AD%E5%BE%97%E6%96%B0%E5%9F%9F%E5%90%8Dhaoink/">购得新域名Hao.Ink</a></h3>
           <p>
   <small>
-    April 27, 2022&nbsp;· 402 words&nbsp;· One minute</small>
+    2022年4月27日&nbsp;· 402 字&nbsp;· 1 分钟</small>
 
   
 <p>.
-          大概两周前我开始练字，想要建一个网站更新我的练字记录。考虑到常见的域名后缀中“.ink”有墨水的含义，于是就想要注册一个&quot;.ink 
+          <p>大概两周前我开始练字，想要建一个网站更新我的练字记录。考虑到常见的域名后缀中“.ink”有墨水的含义，于是就想要注册一个&quot;.ink&quot;的域名。</p> 
         </div>
       </article>
       
@@ -190,11 +354,12 @@ img {
           <h3><a href="/tech/2022-04-15-wordpress%E6%8A%80%E5%B7%A7%E4%BD%BF%E7%94%A8github%E5%9B%BE%E5%BA%8Acdn%E5%8A%A0%E9%80%9F%E4%B8%AA%E6%80%A7%E5%8C%96%E5%AD%97%E4%BD%93/">Wordpress技巧：使用Github图床；CDN加速个性化字体</a></h3>
           <p>
   <small>
-    April 15, 2022&nbsp;· 677 words&nbsp;· 2 min</small>
+    2022年4月15日&nbsp;· 677 字&nbsp;· 2 分钟</small>
 
   
 <p>.
-          Wordpress技巧：使用Github图床；CDN加速个性化字体 对于主机带宽和容量有限的个人网站站长，我们可以使用Github免费为自己的 
+          <h1 id="wordpress技巧使用github图床cdn加速个性化字体">Wordpress技巧：使用Github图床；CDN加速个性化字体</h1>
+<p>对于主机带宽和容量有限的个人网站站长，我们可以使用Github免费为自己的网站提供图床和CDN加速。鉴于Github已经是世界上最大的代码托管网站，这样的图床和CDN亦相对可靠。</p> 
         </div>
       </article>
       
@@ -203,11 +368,12 @@ img {
           <h3><a href="/tech/2019-12-25-%E4%BD%BF%E7%94%A8httrack%E5%92%8Cgithub%E8%BF%9B%E8%A1%8C%E7%BD%91%E7%AB%99%E7%A1%AC%E6%A0%B8%E5%A4%87%E4%BB%BD/">使用HTTrack和Github进行网站“硬核备份”</a></h3>
           <p>
   <small>
-    December 25, 2019&nbsp;· 647 words&nbsp;· 2 min</small>
+    2019年12月25日&nbsp;· 647 字&nbsp;· 2 分钟</small>
 
   
 <p>.
-          使用HTTrack和Github进行网站“硬核备份” 网站备份有多种方式，常见的如使用WordPress插件备份[1]或者在主机中自行打包数据 
+          <h1 id="使用httrack和github进行网站硬核备份">使用HTTrack和Github进行网站“硬核备份”</h1>
+<p>网站备份有多种方式，常见的如使用WordPress插件备份[1]或者在主机中自行打包数据库备份[2]等。但有没有一种能够快速、又能保持原貌的网站备份方式呢？答案是肯定的。最近我发现了一种“硬核”的备份方式：配合使用网站下载工具HTTrack和Github，可以将网站完整的下载至本地硬盘或者上传到安全的网络空间上。<!-- raw HTML omitted --></p> 
         </div>
       </article>
       
@@ -216,11 +382,11 @@ img {
           <h3><a href="/blog/2018-06-11--%E8%BF%99%E6%98%AF%E4%B8%80%E4%B8%AA%E6%96%B0%E7%9A%84%E8%B5%B7%E7%82%B9.md/">这是一个新的起点</a></h3>
           <p>
   <small>
-    June 11, 2018&nbsp;· 619 words&nbsp;· 2 min</small>
+    2018年6月11日&nbsp;· 619 字&nbsp;· 2 分钟</small>
 
   
 <p>.
-          现在是2018年6月11日 —— 自我第一次接触网页设计已经一年多了，自我将网站托管到Github Pages, 并使用Jekyll框架已经近两个月。哦对了， 
+          <p>　　现在是2018年6月11日 —— 自我第一次接触网页设计已经一年多了，自我将网站托管到<em>Github Pages</em>, 并使用<em>Jekyll</em>框架已经近两个月。哦对了，距离这学期的第一门期末考试还有不到一周了。</p> 
         </div>
       </article>
       </div>

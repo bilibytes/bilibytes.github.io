@@ -3,33 +3,196 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> Hugo博客一建自动部署以及本地备份</title>
     <meta charset="utf-8">
-    <meta name="description" content="Ladder@find ./bilibytes.github.io -mindepth 1 ! -name &#34;.git&#34; ! -name &#34;CNAME&#34; ! -path &#34;./bilibytes.github.io .git/*&#34; -exec rm -rf {} &#43; python3 backup_website_in_html.py hugo cd bilibytes.github.io git init git remote add origin https://github.com/bilibytes/bilibytes.github.io.git git add . git commit -m &#34;$(date)&#34; git pull --rebase origin main git push --set-upstream origin main import os import re import markdown import requests from pathlib import Path import shutil import yaml from urllib.parse import urlparse def extract_metadata_and_content(markdown_content):">
+    <meta name="description" content="Ladder@find ./bilibytes.github.io -mindepth 1 ! -name &#34;.git&#34; ! -name &#34;CNAME&#34; ! -path &#34;./bilibytes.github.io .git/*&#34; -exec rm -rf {} &#43;
+
+python3 backup_website_in_html.py
+
+hugo
+
+cd bilibytes.github.io
+
+git init
+
+git remote add origin https://github.com/bilibytes/bilibytes.github.io.git
+
+git add .
+
+git commit -m &#34;$(date)&#34;
+
+git pull --rebase origin main
+
+git push --set-upstream origin main
+import os
+import re
+import markdown
+import requests
+from pathlib import Path
+import shutil
+import yaml
+from urllib.parse import urlparse
+
+def extract_metadata_and_content(markdown_content):
+    metadata = {}
+    match = re.match(r&#39;^---\n([\s\S]&#43;?)\n---\n([\s\S]*)&#39;, markdown_content)
+    if match:
+        metadata = yaml.safe_load(match.group(1))
+        content = match.group(2)
+        return metadata, content
+    return {}, markdown_content
+
+def extract_content_after_title(markdown_content):
+    match = re.search(r&#39;(?:^|\n)#&#43;\s&#43;(.&#43;?)(?:\n|$)([\s\S]*)&#39;, markdown_content)
+    if match:
+        return match.group(2)
+    return markdown_content
+
+def download_image(image_url, images_folder, retries=3):
+    parsed_url = urlparse(image_url)
+    image_name = os.path.basename(parsed_url.path)
+    local_image_path = os.path.join(images_folder, image_name)
+
+    if parsed_url.scheme in (&#39;http&#39;, &#39;https&#39;):
+        for attempt in range(retries):
+            try:
+                response = requests.get(image_url, stream=True, timeout=5)
+                if response.status_code == 200:
+                    with open(local_image_path, &#39;wb&#39;) as out_file:
+                        shutil.copyfileobj(response.raw, out_file)
+                    break
+            except requests.exceptions.RequestException as e:
+                print(f&#34;Attempt {attempt &#43; 1} failed to download {image_url}: {e}&#34;)
+            if attempt == retries - 1:
+                print(f&#34;Failed to download image after {retries} attempts: {image_url}&#34;)
+                return None
+    else:
+        if os.path.exists(image_url):
+            shutil.copy(image_url, local_image_path)
+        else:
+            print(f&#34;Local image not found: {image_url}&#34;)
+            return None
+
+    return os.path.join(&#39;html_images_local&#39;, image_name)
+
+def update_image_paths(html_content, input_folder, images_folder):
+    img_tags = re.findall(r&#39;&lt;img[^&gt;]&#43;src=&#34;([^&#34;&gt;]&#43;)&#34;&#39;, html_content)
+    
+    for img_path in img_tags:
+        if not urlparse(img_path).scheme:
+            img_path = os.path.join(input_folder, img_path)
+        
+        local_img_path = download_image(img_path, images_folder)
+        if local_img_path:
+            html_content = html_content.replace(img_path, local_img_path)
+    
+    return html_content
+
+def markdown_to_html(markdown_content, input_folder, output_folder):
+    metadata, content = extract_metadata_and_content(markdown_content)
+    content_to_convert = extract_content_after_title(content)
+    html_content = markdown.markdown(content_to_convert, extensions=[&#39;fenced_code&#39;, &#39;tables&#39;])
+
+    if &#39;title&#39; in metadata:
+        title_html = f&#34;&lt;h1&gt;{metadata[&#39;title&#39;]}&lt;/h1&gt;\n&#34;
+        html_content = title_html &#43; html_content
+
+    images_folder = os.path.join(output_folder, &#39;html_images_local&#39;)
+    os.makedirs(images_folder, exist_ok=True)
+    
+    html_content = update_image_paths(html_content, input_folder, images_folder)
+    html_with_style = add_css_styles(html_content)
+
+    return html_with_style
+
+def add_css_styles(html_content):
+    style = &#39;&#39;&#39;
+    &lt;style&gt;
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 10px 0;
+        }
+        pre {
+            background-color: #f4f4f4;
+            padding: 10px;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+        code {
+            font-family: monospace;
+            background-color: #f4f4f4;
+            padding: 2px 4px;
+            border-radius: 3px;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            color: #333;
+        }
+        p {
+            margin: 10px 0;
+        }
+    &lt;/style&gt;
+    &#39;&#39;&#39;
+    return f&#34;&lt;html&gt;&lt;head&gt;{style}&lt;/head&gt;&lt;body&gt;{html_content}&lt;/body&gt;&lt;/html&gt;&#34;
+
+def process_markdown_files(input_folder, output_folder):
+    os.makedirs(output_folder, exist_ok=True)
+    
+    for md_file in Path(input_folder).rglob(&#39;*.md&#39;):
+        with open(md_file, &#39;r&#39;, encoding=&#39;utf-8&#39;) as file:
+            markdown_content = file.read()
+        
+        html_content = markdown_to_html(markdown_content, input_folder, output_folder)
+        
+        output_file = Path(output_folder) / (md_file.stem &#43; &#39;.html&#39;)
+        
+        with open(output_file, &#39;w&#39;, encoding=&#39;utf-8&#39;) as file:
+            file.write(html_content)
+        
+        print(f&#34;Generated HTML: {output_file}&#34;)
+
+# Set the input folder containing markdown files
+input_folder_blog = &#39;./content/blog&#39;
+input_folder_tech = &#39;./content/tech&#39;
+input_folder_writings = &#39;./content/writings&#39;
+# Set the output folder where HTML files and images will be saved
+output_folder = &#39;./Backup_in_HTML&#39;
+
+# Convert all markdown files to HTML
+process_markdown_files(input_folder_blog, output_folder)
+process_markdown_files(input_folder_tech, output_folder)
+process_markdown_files(input_folder_writings, output_folder)
+（2024.08.30 苏黎世）">
     <meta name="author" content="DayDay.Plus">
     <link rel="canonical" href="https://www.dayday.plus/tech/2024-08-30-hugo%E5%8D%9A%E5%AE%A2%E4%B8%80%E9%94%AE%E8%87%AA%E5%8A%A8%E9%83%A8%E7%BD%B2%E4%BB%A5%E5%8F%8A%E6%9C%AC%E5%9C%B0%E5%A4%87%E4%BB%BD/">
 
     <link rel="alternate" type="application/rss+xml" href="https://www.dayday.plus//index.xml" title="DayDay.Plus">
 
     
-  
-
-
 
 
     <meta property="og:url" content="https://www.dayday.plus/tech/2024-08-30-hugo%E5%8D%9A%E5%AE%A2%E4%B8%80%E9%94%AE%E8%87%AA%E5%8A%A8%E9%83%A8%E7%BD%B2%E4%BB%A5%E5%8F%8A%E6%9C%AC%E5%9C%B0%E5%A4%87%E4%BB%BD/">
-  <meta property="og:site_name" content="DayDay.Plus">
-  <meta property="og:title" content=" Hugo博客一建自动部署以及本地备份">
-  <meta property="og:description" content="find ./bilibytes.github.io -mindepth 1 ! -name &#34;.git&#34; ! -name &#34;CNAME&#34; ! -path &#34;./bilibytes.github.io .git/*&#34; -exec rm -rf {} &#43; python3 backup_website_in_html.py hugo cd bilibytes.github.io git init git remote add origin https://github.com/bilibytes/bilibytes.github.io.git git add . git commit -m &#34;$(date)&#34; git pull --rebase origin main git push --set-upstream origin main import os import re import markdown import requests from pathlib import Path import shutil import yaml from urllib.parse import urlparse def extract_metadata_and_content(markdown_content):">
-  <meta property="og:locale" content="zh">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="tech">
-    <meta property="article:published_time" content="2024-08-30T00:00:00+00:00">
-    <meta property="article:modified_time" content="2025-03-08T13:45:00+01:00">
-    <meta property="article:tag" content="网站">
+	<meta property="og:site_name" content="DayDay.Plus">
+	<meta property="og:title" content=" Hugo博客一建自动部署以及本地备份">
+	<meta property="og:description" content="find ./bilibytes.github.io -mindepth 1 ! -name &#34;.git&#34; ! -name &#34;CNAME&#34; ! -path &#34;./bilibytes.github.io .git/*&#34; -exec rm -rf {} &#43; python3 backup_website_in_html.py hugo cd bilibytes.github.io git init git remote add origin https://github.com/bilibytes/bilibytes.github.io.git git add . git commit -m &#34;$(date)&#34; git pull --rebase origin main git push --set-upstream origin main import os import re import markdown import requests from pathlib import Path import shutil import yaml from urllib.parse import urlparse def extract_metadata_and_content(markdown_content): metadata = {} match = re.match(r&#39;^---\n([\s\S]&#43;?)\n---\n([\s\S]*)&#39;, markdown_content) if match: metadata = yaml.safe_load(match.group(1)) content = match.group(2) return metadata, content return {}, markdown_content def extract_content_after_title(markdown_content): match = re.search(r&#39;(?:^|\n)#&#43;\s&#43;(.&#43;?)(?:\n|$)([\s\S]*)&#39;, markdown_content) if match: return match.group(2) return markdown_content def download_image(image_url, images_folder, retries=3): parsed_url = urlparse(image_url) image_name = os.path.basename(parsed_url.path) local_image_path = os.path.join(images_folder, image_name) if parsed_url.scheme in (&#39;http&#39;, &#39;https&#39;): for attempt in range(retries): try: response = requests.get(image_url, stream=True, timeout=5) if response.status_code == 200: with open(local_image_path, &#39;wb&#39;) as out_file: shutil.copyfileobj(response.raw, out_file) break except requests.exceptions.RequestException as e: print(f&#34;Attempt {attempt &#43; 1} failed to download {image_url}: {e}&#34;) if attempt == retries - 1: print(f&#34;Failed to download image after {retries} attempts: {image_url}&#34;) return None else: if os.path.exists(image_url): shutil.copy(image_url, local_image_path) else: print(f&#34;Local image not found: {image_url}&#34;) return None return os.path.join(&#39;html_images_local&#39;, image_name) def update_image_paths(html_content, input_folder, images_folder): img_tags = re.findall(r&#39;&lt;img[^&gt;]&#43;src=&#34;([^&#34;&gt;]&#43;)&#34;&#39;, html_content) for img_path in img_tags: if not urlparse(img_path).scheme: img_path = os.path.join(input_folder, img_path) local_img_path = download_image(img_path, images_folder) if local_img_path: html_content = html_content.replace(img_path, local_img_path) return html_content def markdown_to_html(markdown_content, input_folder, output_folder): metadata, content = extract_metadata_and_content(markdown_content) content_to_convert = extract_content_after_title(content) html_content = markdown.markdown(content_to_convert, extensions=[&#39;fenced_code&#39;, &#39;tables&#39;]) if &#39;title&#39; in metadata: title_html = f&#34;&lt;h1&gt;{metadata[&#39;title&#39;]}&lt;/h1&gt;\n&#34; html_content = title_html &#43; html_content images_folder = os.path.join(output_folder, &#39;html_images_local&#39;) os.makedirs(images_folder, exist_ok=True) html_content = update_image_paths(html_content, input_folder, images_folder) html_with_style = add_css_styles(html_content) return html_with_style def add_css_styles(html_content): style = &#39;&#39;&#39; &lt;style&gt; body { font-family: Arial, sans-serif; line-height: 1.6; margin: 20px; max-width: 800px; margin-left: auto; margin-right: auto; } img { max-width: 100%; height: auto; display: block; margin: 10px 0; } pre { background-color: #f4f4f4; padding: 10px; border-radius: 5px; overflow-x: auto; } code { font-family: monospace; background-color: #f4f4f4; padding: 2px 4px; border-radius: 3px; } h1, h2, h3, h4, h5, h6 { color: #333; } p { margin: 10px 0; } &lt;/style&gt; &#39;&#39;&#39; return f&#34;&lt;html&gt;&lt;head&gt;{style}&lt;/head&gt;&lt;body&gt;{html_content}&lt;/body&gt;&lt;/html&gt;&#34; def process_markdown_files(input_folder, output_folder): os.makedirs(output_folder, exist_ok=True) for md_file in Path(input_folder).rglob(&#39;*.md&#39;): with open(md_file, &#39;r&#39;, encoding=&#39;utf-8&#39;) as file: markdown_content = file.read() html_content = markdown_to_html(markdown_content, input_folder, output_folder) output_file = Path(output_folder) / (md_file.stem &#43; &#39;.html&#39;) with open(output_file, &#39;w&#39;, encoding=&#39;utf-8&#39;) as file: file.write(html_content) print(f&#34;Generated HTML: {output_file}&#34;) # Set the input folder containing markdown files input_folder_blog = &#39;./content/blog&#39; input_folder_tech = &#39;./content/tech&#39; input_folder_writings = &#39;./content/writings&#39; # Set the output folder where HTML files and images will be saved output_folder = &#39;./Backup_in_HTML&#39; # Convert all markdown files to HTML process_markdown_files(input_folder_blog, output_folder) process_markdown_files(input_folder_tech, output_folder) process_markdown_files(input_folder_writings, output_folder) （2024.08.30 苏黎世）">
+	<meta property="og:locale" content="zh">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="tech">
+		<meta property="article:published_time" content="2024-08-30T00:00:00+00:00">
+		<meta property="article:modified_time" content="2025-03-08T13:45:00+01:00">
+		<meta property="article:tag" content="网站">
 
 
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content=" Hugo博客一建自动部署以及本地备份">
-  <meta name="twitter:description" content="find ./bilibytes.github.io -mindepth 1 ! -name &#34;.git&#34; ! -name &#34;CNAME&#34; ! -path &#34;./bilibytes.github.io .git/*&#34; -exec rm -rf {} &#43; python3 backup_website_in_html.py hugo cd bilibytes.github.io git init git remote add origin https://github.com/bilibytes/bilibytes.github.io.git git add . git commit -m &#34;$(date)&#34; git pull --rebase origin main git push --set-upstream origin main import os import re import markdown import requests from pathlib import Path import shutil import yaml from urllib.parse import urlparse def extract_metadata_and_content(markdown_content):">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content=" Hugo博客一建自动部署以及本地备份">
+	<meta name="twitter:description" content="find ./bilibytes.github.io -mindepth 1 ! -name &#34;.git&#34; ! -name &#34;CNAME&#34; ! -path &#34;./bilibytes.github.io .git/*&#34; -exec rm -rf {} &#43; python3 backup_website_in_html.py hugo cd bilibytes.github.io git init git remote add origin https://github.com/bilibytes/bilibytes.github.io.git git add . git commit -m &#34;$(date)&#34; git pull --rebase origin main git push --set-upstream origin main import os import re import markdown import requests from pathlib import Path import shutil import yaml from urllib.parse import urlparse def extract_metadata_and_content(markdown_content): metadata = {} match = re.match(r&#39;^---\n([\s\S]&#43;?)\n---\n([\s\S]*)&#39;, markdown_content) if match: metadata = yaml.safe_load(match.group(1)) content = match.group(2) return metadata, content return {}, markdown_content def extract_content_after_title(markdown_content): match = re.search(r&#39;(?:^|\n)#&#43;\s&#43;(.&#43;?)(?:\n|$)([\s\S]*)&#39;, markdown_content) if match: return match.group(2) return markdown_content def download_image(image_url, images_folder, retries=3): parsed_url = urlparse(image_url) image_name = os.path.basename(parsed_url.path) local_image_path = os.path.join(images_folder, image_name) if parsed_url.scheme in (&#39;http&#39;, &#39;https&#39;): for attempt in range(retries): try: response = requests.get(image_url, stream=True, timeout=5) if response.status_code == 200: with open(local_image_path, &#39;wb&#39;) as out_file: shutil.copyfileobj(response.raw, out_file) break except requests.exceptions.RequestException as e: print(f&#34;Attempt {attempt &#43; 1} failed to download {image_url}: {e}&#34;) if attempt == retries - 1: print(f&#34;Failed to download image after {retries} attempts: {image_url}&#34;) return None else: if os.path.exists(image_url): shutil.copy(image_url, local_image_path) else: print(f&#34;Local image not found: {image_url}&#34;) return None return os.path.join(&#39;html_images_local&#39;, image_name) def update_image_paths(html_content, input_folder, images_folder): img_tags = re.findall(r&#39;&lt;img[^&gt;]&#43;src=&#34;([^&#34;&gt;]&#43;)&#34;&#39;, html_content) for img_path in img_tags: if not urlparse(img_path).scheme: img_path = os.path.join(input_folder, img_path) local_img_path = download_image(img_path, images_folder) if local_img_path: html_content = html_content.replace(img_path, local_img_path) return html_content def markdown_to_html(markdown_content, input_folder, output_folder): metadata, content = extract_metadata_and_content(markdown_content) content_to_convert = extract_content_after_title(content) html_content = markdown.markdown(content_to_convert, extensions=[&#39;fenced_code&#39;, &#39;tables&#39;]) if &#39;title&#39; in metadata: title_html = f&#34;&lt;h1&gt;{metadata[&#39;title&#39;]}&lt;/h1&gt;\n&#34; html_content = title_html &#43; html_content images_folder = os.path.join(output_folder, &#39;html_images_local&#39;) os.makedirs(images_folder, exist_ok=True) html_content = update_image_paths(html_content, input_folder, images_folder) html_with_style = add_css_styles(html_content) return html_with_style def add_css_styles(html_content): style = &#39;&#39;&#39; &lt;style&gt; body { font-family: Arial, sans-serif; line-height: 1.6; margin: 20px; max-width: 800px; margin-left: auto; margin-right: auto; } img { max-width: 100%; height: auto; display: block; margin: 10px 0; } pre { background-color: #f4f4f4; padding: 10px; border-radius: 5px; overflow-x: auto; } code { font-family: monospace; background-color: #f4f4f4; padding: 2px 4px; border-radius: 3px; } h1, h2, h3, h4, h5, h6 { color: #333; } p { margin: 10px 0; } &lt;/style&gt; &#39;&#39;&#39; return f&#34;&lt;html&gt;&lt;head&gt;{style}&lt;/head&gt;&lt;body&gt;{html_content}&lt;/body&gt;&lt;/html&gt;&#34; def process_markdown_files(input_folder, output_folder): os.makedirs(output_folder, exist_ok=True) for md_file in Path(input_folder).rglob(&#39;*.md&#39;): with open(md_file, &#39;r&#39;, encoding=&#39;utf-8&#39;) as file: markdown_content = file.read() html_content = markdown_to_html(markdown_content, input_folder, output_folder) output_file = Path(output_folder) / (md_file.stem &#43; &#39;.html&#39;) with open(output_file, &#39;w&#39;, encoding=&#39;utf-8&#39;) as file: file.write(html_content) print(f&#34;Generated HTML: {output_file}&#34;) # Set the input folder containing markdown files input_folder_blog = &#39;./content/blog&#39; input_folder_tech = &#39;./content/tech&#39; input_folder_writings = &#39;./content/writings&#39; # Set the output folder where HTML files and images will be saved output_folder = &#39;./Backup_in_HTML&#39; # Convert all markdown files to HTML process_markdown_files(input_folder_blog, output_folder) process_markdown_files(input_folder_tech, output_folder) process_markdown_files(input_folder_writings, output_folder) （2024.08.30 苏黎世）">
 
 
 <script type="application/ld+json">
@@ -58,11 +221,11 @@
   "@type": "BlogPosting",
   "headline": " Hugo博客一建自动部署以及本地备份",
   "name": " Hugo博客一建自动部署以及本地备份",
-  "description": "find ./bilibytes.github.io -mindepth 1 ! -name \u0026#34;.git\u0026#34; ! -name \u0026#34;CNAME\u0026#34; ! -path \u0026#34;./bilibytes.github.io .git/*\u0026#34; -exec rm -rf {} + python3 backup_website_in_html.py hugo cd bilibytes.github.io git init git remote add origin https://github.com/bilibytes/bilibytes.github.io.git git add . git commit -m \u0026#34;$(date)\u0026#34; git pull --rebase origin main git push --set-upstream origin main import os import re import markdown import requests from pathlib import Path import shutil import yaml from urllib.parse import urlparse def extract_metadata_and_content(markdown_content):",
+  "description": "find ./bilibytes.github.io -mindepth 1 ! -name \u0026#34;.git\u0026#34; ! -name \u0026#34;CNAME\u0026#34; ! -path \u0026#34;./bilibytes.github.io .git/*\u0026#34; -exec rm -rf {} + python3 backup_website_in_html.py hugo cd bilibytes.github.io git init git remote add origin https://github.com/bilibytes/bilibytes.github.io.git git add . git commit -m \u0026#34;$(date)\u0026#34; git pull --rebase origin main git push --set-upstream origin main import os import re import markdown import requests from pathlib import Path import shutil import yaml from urllib.parse import urlparse def extract_metadata_and_content(markdown_content): metadata = {} match = re.match(r\u0026#39;^---\\n([\\s\\S]+?)\\n---\\n([\\s\\S]*)\u0026#39;, markdown_content) if match: metadata = yaml.safe_load(match.group(1)) content = match.group(2) return metadata, content return {}, markdown_content def extract_content_after_title(markdown_content): match = re.search(r\u0026#39;(?:^|\\n)#+\\s+(.+?)(?:\\n|$)([\\s\\S]*)\u0026#39;, markdown_content) if match: return match.group(2) return markdown_content def download_image(image_url, images_folder, retries=3): parsed_url = urlparse(image_url) image_name = os.path.basename(parsed_url.path) local_image_path = os.path.join(images_folder, image_name) if parsed_url.scheme in (\u0026#39;http\u0026#39;, \u0026#39;https\u0026#39;): for attempt in range(retries): try: response = requests.get(image_url, stream=True, timeout=5) if response.status_code == 200: with open(local_image_path, \u0026#39;wb\u0026#39;) as out_file: shutil.copyfileobj(response.raw, out_file) break except requests.exceptions.RequestException as e: print(f\u0026#34;Attempt {attempt + 1} failed to download {image_url}: {e}\u0026#34;) if attempt == retries - 1: print(f\u0026#34;Failed to download image after {retries} attempts: {image_url}\u0026#34;) return None else: if os.path.exists(image_url): shutil.copy(image_url, local_image_path) else: print(f\u0026#34;Local image not found: {image_url}\u0026#34;) return None return os.path.join(\u0026#39;html_images_local\u0026#39;, image_name) def update_image_paths(html_content, input_folder, images_folder): img_tags = re.findall(r\u0026#39;\u0026lt;img[^\u0026gt;]+src=\u0026#34;([^\u0026#34;\u0026gt;]+)\u0026#34;\u0026#39;, html_content) for img_path in img_tags: if not urlparse(img_path).scheme: img_path = os.path.join(input_folder, img_path) local_img_path = download_image(img_path, images_folder) if local_img_path: html_content = html_content.replace(img_path, local_img_path) return html_content def markdown_to_html(markdown_content, input_folder, output_folder): metadata, content = extract_metadata_and_content(markdown_content) content_to_convert = extract_content_after_title(content) html_content = markdown.markdown(content_to_convert, extensions=[\u0026#39;fenced_code\u0026#39;, \u0026#39;tables\u0026#39;]) if \u0026#39;title\u0026#39; in metadata: title_html = f\u0026#34;\u0026lt;h1\u0026gt;{metadata[\u0026#39;title\u0026#39;]}\u0026lt;/h1\u0026gt;\\n\u0026#34; html_content = title_html + html_content images_folder = os.path.join(output_folder, \u0026#39;html_images_local\u0026#39;) os.makedirs(images_folder, exist_ok=True) html_content = update_image_paths(html_content, input_folder, images_folder) html_with_style = add_css_styles(html_content) return html_with_style def add_css_styles(html_content): style = \u0026#39;\u0026#39;\u0026#39; \u0026lt;style\u0026gt; body { font-family: Arial, sans-serif; line-height: 1.6; margin: 20px; max-width: 800px; margin-left: auto; margin-right: auto; } img { max-width: 100%; height: auto; display: block; margin: 10px 0; } pre { background-color: #f4f4f4; padding: 10px; border-radius: 5px; overflow-x: auto; } code { font-family: monospace; background-color: #f4f4f4; padding: 2px 4px; border-radius: 3px; } h1, h2, h3, h4, h5, h6 { color: #333; } p { margin: 10px 0; } \u0026lt;/style\u0026gt; \u0026#39;\u0026#39;\u0026#39; return f\u0026#34;\u0026lt;html\u0026gt;\u0026lt;head\u0026gt;{style}\u0026lt;/head\u0026gt;\u0026lt;body\u0026gt;{html_content}\u0026lt;/body\u0026gt;\u0026lt;/html\u0026gt;\u0026#34; def process_markdown_files(input_folder, output_folder): os.makedirs(output_folder, exist_ok=True) for md_file in Path(input_folder).rglob(\u0026#39;*.md\u0026#39;): with open(md_file, \u0026#39;r\u0026#39;, encoding=\u0026#39;utf-8\u0026#39;) as file: markdown_content = file.read() html_content = markdown_to_html(markdown_content, input_folder, output_folder) output_file = Path(output_folder) / (md_file.stem + \u0026#39;.html\u0026#39;) with open(output_file, \u0026#39;w\u0026#39;, encoding=\u0026#39;utf-8\u0026#39;) as file: file.write(html_content) print(f\u0026#34;Generated HTML: {output_file}\u0026#34;) # Set the input folder containing markdown files input_folder_blog = \u0026#39;./content/blog\u0026#39; input_folder_tech = \u0026#39;./content/tech\u0026#39; input_folder_writings = \u0026#39;./content/writings\u0026#39; # Set the output folder where HTML files and images will be saved output_folder = \u0026#39;./Backup_in_HTML\u0026#39; # Convert all markdown files to HTML process_markdown_files(input_folder_blog, output_folder) process_markdown_files(input_folder_tech, output_folder) process_markdown_files(input_folder_writings, output_folder) （2024.08.30 苏黎世）\n",
   "keywords": [
     "网站"
   ],
-  "articleBody": "find ./bilibytes.github.io -mindepth 1 ! -name \".git\" ! -name \"CNAME\" ! -path \"./bilibytes.github.io .git/*\" -exec rm -rf {} + python3 backup_website_in_html.py hugo cd bilibytes.github.io git init git remote add origin https://github.com/bilibytes/bilibytes.github.io.git git add . git commit -m \"$(date)\" git pull --rebase origin main git push --set-upstream origin main import os import re import markdown import requests from pathlib import Path import shutil import yaml from urllib.parse import urlparse def extract_metadata_and_content(markdown_content): metadata = {} match = re.match(r'^---\\n([\\s\\S]+?)\\n---\\n([\\s\\S]*)', markdown_content) if match: metadata = yaml.safe_load(match.group(1)) content = match.group(2) return metadata, content return {}, markdown_content def extract_content_after_title(markdown_content): match = re.search(r'(?:^|\\n)#+\\s+(.+?)(?:\\n|$)([\\s\\S]*)', markdown_content) if match: return match.group(2) return markdown_content def download_image(image_url, images_folder, retries=3): parsed_url = urlparse(image_url) image_name = os.path.basename(parsed_url.path) local_image_path = os.path.join(images_folder, image_name) if parsed_url.scheme in ('http', 'https'): for attempt in range(retries): try: response = requests.get(image_url, stream=True, timeout=5) if response.status_code == 200: with open(local_image_path, 'wb') as out_file: shutil.copyfileobj(response.raw, out_file) break except requests.exceptions.RequestException as e: print(f\"Attempt {attempt + 1} failed to download {image_url}: {e}\") if attempt == retries - 1: print(f\"Failed to download image after {retries} attempts: {image_url}\") return None else: if os.path.exists(image_url): shutil.copy(image_url, local_image_path) else: print(f\"Local image not found: {image_url}\") return None return os.path.join('html_images_local', image_name) def update_image_paths(html_content, input_folder, images_folder): img_tags = re.findall(r']+src=\"([^\"\u003e]+)\"', html_content) for img_path in img_tags: if not urlparse(img_path).scheme: img_path = os.path.join(input_folder, img_path) local_img_path = download_image(img_path, images_folder) if local_img_path: html_content = html_content.replace(img_path, local_img_path) return html_content def markdown_to_html(markdown_content, input_folder, output_folder): metadata, content = extract_metadata_and_content(markdown_content) content_to_convert = extract_content_after_title(content) html_content = markdown.markdown(content_to_convert, extensions=['fenced_code', 'tables']) if 'title' in metadata: title_html = f\"{metadata['title']}\\n\" html_content = title_html + html_content images_folder = os.path.join(output_folder, 'html_images_local') os.makedirs(images_folder, exist_ok=True) html_content = update_image_paths(html_content, input_folder, images_folder) html_with_style = add_css_styles(html_content) return html_with_style def add_css_styles(html_content): style = ''' ''' return f\"{style}{html_content}\" def process_markdown_files(input_folder, output_folder): os.makedirs(output_folder, exist_ok=True) for md_file in Path(input_folder).rglob('*.md'): with open(md_file, 'r', encoding='utf-8') as file: markdown_content = file.read() html_content = markdown_to_html(markdown_content, input_folder, output_folder) output_file = Path(output_folder) / (md_file.stem + '.html') with open(output_file, 'w', encoding='utf-8') as file: file.write(html_content) print(f\"Generated HTML: {output_file}\") # Set the input folder containing markdown files input_folder_blog = './content/blog' input_folder_tech = './content/tech' input_folder_writings = './content/writings' # Set the output folder where HTML files and images will be saved output_folder = './Backup_in_HTML' # Convert all markdown files to HTML process_markdown_files(input_folder_blog, output_folder) process_markdown_files(input_folder_tech, output_folder) process_markdown_files(input_folder_writings, output_folder) （2024.08.30 苏黎世）\n",
+  "articleBody": "find ./bilibytes.github.io -mindepth 1 ! -name \".git\" ! -name \"CNAME\" ! -path \"./bilibytes.github.io .git/*\" -exec rm -rf {} + python3 backup_website_in_html.py hugo cd bilibytes.github.io git init git remote add origin https://github.com/bilibytes/bilibytes.github.io.git git add . git commit -m \"$(date)\" git pull --rebase origin main git push --set-upstream origin main import os import re import markdown import requests from pathlib import Path import shutil import yaml from urllib.parse import urlparse def extract_metadata_and_content(markdown_content): metadata = {} match = re.match(r'^---\\n([\\s\\S]+?)\\n---\\n([\\s\\S]*)', markdown_content) if match: metadata = yaml.safe_load(match.group(1)) content = match.group(2) return metadata, content return {}, markdown_content def extract_content_after_title(markdown_content): match = re.search(r'(?:^|\\n)#+\\s+(.+?)(?:\\n|$)([\\s\\S]*)', markdown_content) if match: return match.group(2) return markdown_content def download_image(image_url, images_folder, retries=3): parsed_url = urlparse(image_url) image_name = os.path.basename(parsed_url.path) local_image_path = os.path.join(images_folder, image_name) if parsed_url.scheme in ('http', 'https'): for attempt in range(retries): try: response = requests.get(image_url, stream=True, timeout=5) if response.status_code == 200: with open(local_image_path, 'wb') as out_file: shutil.copyfileobj(response.raw, out_file) break except requests.exceptions.RequestException as e: print(f\"Attempt {attempt + 1} failed to download {image_url}: {e}\") if attempt == retries - 1: print(f\"Failed to download image after {retries} attempts: {image_url}\") return None else: if os.path.exists(image_url): shutil.copy(image_url, local_image_path) else: print(f\"Local image not found: {image_url}\") return None return os.path.join('html_images_local', image_name) def update_image_paths(html_content, input_folder, images_folder): img_tags = re.findall(r']+src=\"([^\"\u003e]+)\"', html_content) for img_path in img_tags: if not urlparse(img_path).scheme: img_path = os.path.join(input_folder, img_path) local_img_path = download_image(img_path, images_folder) if local_img_path: html_content = html_content.replace(img_path, local_img_path) return html_content def markdown_to_html(markdown_content, input_folder, output_folder): metadata, content = extract_metadata_and_content(markdown_content) content_to_convert = extract_content_after_title(content) html_content = markdown.markdown(content_to_convert, extensions=['fenced_code', 'tables']) if 'title' in metadata: title_html = f\" {metadata['title']} \\n\" html_content = title_html + html_content images_folder = os.path.join(output_folder, 'html_images_local') os.makedirs(images_folder, exist_ok=True) html_content = update_image_paths(html_content, input_folder, images_folder) html_with_style = add_css_styles(html_content) return html_with_style def add_css_styles(html_content): style = ''' ''' return f\"{style}{html_content}\" def process_markdown_files(input_folder, output_folder): os.makedirs(output_folder, exist_ok=True) for md_file in Path(input_folder).rglob('*.md'): with open(md_file, 'r', encoding='utf-8') as file: markdown_content = file.read() html_content = markdown_to_html(markdown_content, input_folder, output_folder) output_file = Path(output_folder) / (md_file.stem + '.html') with open(output_file, 'w', encoding='utf-8') as file: file.write(html_content) print(f\"Generated HTML: {output_file}\") # Set the input folder containing markdown files input_folder_blog = './content/blog' input_folder_tech = './content/tech' input_folder_writings = './content/writings' # Set the output folder where HTML files and images will be saved output_folder = './Backup_in_HTML' # Convert all markdown files to HTML process_markdown_files(input_folder_blog, output_folder) process_markdown_files(input_folder_tech, output_folder) process_markdown_files(input_folder_writings, output_folder) （2024.08.30 苏黎世）\n",
   "wordCount" : "442",
   "inLanguage": "en",
   "datePublished": "2024-08-30T00:00:00Z",
@@ -97,7 +260,7 @@
     
     
     
-    <link rel="stylesheet" href="/css/main.min.ec28f09e946fc0df77c187fcd0d0ebde58fca6de8efb8e1620f3d45c32d4da88.css" integrity="sha256-7CjwnpRvwN93wYf80NDr3lj8pt6O&#43;44WIPPUXDLU2og=" crossorigin="anonymous" media="screen" />
+    <link rel="stylesheet" href="/css/main.min.adda7110b0ecc29c1339eb577c1d7f1c812d7f7a443ce700537aa44121df68ea.css" integrity="sha256-rdpxELDswpwTOetXfB1/HIEtf3pEPOcAU3qkQSHfaOo=" crossorigin="anonymous" media="screen" />
     
 
 
@@ -105,7 +268,7 @@
     <link rel="stylesheet" href="/scss/highlight/github-dark.min.min.66034289ee9a113219a2c4aae0a8bd2095ab255c832a42efcf5863f10814e7a1.css" />
 
     
-    <script src="/js/highlight.min.min.c607d6febd16934a82eb61d3a896ed9d869f54373cc63ce95864ed5488fe3128.js"></script>
+    <script src="/js/highlight.min.min.65a3017a8aabe1f9330e70527075c8d51bc9634d5cac35077af03588c1df8078.js"></script>
     <script>hljs.highlightAll();</script>
 
     </head>
@@ -196,7 +359,7 @@ img {
 
   <p>
   <small>
-    August 30, 2024&nbsp;· 442 words&nbsp;· One minute</small>
+    2024年8月30日&nbsp;· 442 字&nbsp;· 1 分钟</small>
 
   
 <p>
@@ -205,7 +368,7 @@ img {
     <nav id="TableOfContents"></nav>
   </div>
 
-  <section class="blog-content"><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-shell" data-lang="shell"><span style="display:flex;"><span>find ./bilibytes.github.io -mindepth <span style="color:#ae81ff">1</span> ! -name <span style="color:#e6db74">&#34;.git&#34;</span> ! -name <span style="color:#e6db74">&#34;CNAME&#34;</span> ! -path <span style="color:#e6db74">&#34;./bilibytes.github.io .git/*&#34;</span> -exec rm -rf <span style="color:#f92672">{}</span> +
+  <section class="blog-content"><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-shell" data-lang="shell"><span style="display:flex;"><span>find ./bilibytes.github.io -mindepth <span style="color:#ae81ff">1</span> ! -name <span style="color:#e6db74">&#34;.git&#34;</span> ! -name <span style="color:#e6db74">&#34;CNAME&#34;</span> ! -path <span style="color:#e6db74">&#34;./bilibytes.github.io .git/*&#34;</span> -exec rm -rf <span style="color:#f92672">{}</span> +
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>python3 backup_website_in_html.py
 </span></span><span style="display:flex;"><span>
@@ -224,7 +387,7 @@ img {
 </span></span><span style="display:flex;"><span>git pull --rebase origin main
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span>git push --set-upstream origin main
-</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">import</span> os
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">import</span> os
 </span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> re
 </span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> markdown
 </span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> requests
