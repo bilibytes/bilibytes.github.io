@@ -902,20 +902,23 @@ Zurich&lt;/p&gt;
       <guid>https://www.dayday.plus/blog/2022-04-01-%E7%A7%91%E7%A0%94%E9%A1%B9%E7%9B%AE%E6%8E%A8%E8%BF%9B%E4%B8%AD%E7%94%B1%E7%B2%97%E5%88%B0%E7%BB%86%E7%9A%84%E6%96%87%E6%A1%A3%E8%AE%B0%E5%BD%95/</guid>
       <description>&lt;p&gt;当科研构思和计划书已经初步确定，项目进行到实际推进过程中的时候，我们该如何合理的使用文档记录项目进展呢?这里我初步介绍一下我在硕士毕业论文期间采用的策略，希望能和大家交流分享。&lt;/p&gt;
 &lt;p&gt;首先需要明确的是，科研项目的最终目的是什么?对于大部分的科研新手来说，这个目的无疑是发表论文。因此我们的文档要求一定要根据“发表论文”这个目标进行优化。在硕士论文过程中，我利用了两款常用软件，依据粗、中、细三种“颗粒度”的大小来记录科研进展。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;hr /&gt;
+&lt;h3&gt;&lt;a id=&#34;1%E3%80%81%E7%B2%97%E9%A2%97%E7%B2%92%E5%BA%A6%E4%BD%BF%E7%94%A8-powerpoint%E8%BF%9B%E8%A1%8C%E6%90%AD%E5%BB%BA%E6%96%87%E7%AB%A0%E6%A1%86%E6%9E%B6&#34; class=&#34;anchor&#34; aria-hidden=&#34;true&#34;&gt;&lt;/a&gt;1、粗颗粒度: 使用PowerPoint进行搭建文章框架&lt;/h3&gt;
+我认为一篇优秀的科研论文需要有很好的“故事性”，即论文关注的问题起因和动机如何、研究现状如何、自己的论文如何作出了贡献、贡献的意义又是什么…？在我做科研的时候，比较容易陷入具体研究问题的细节当中，而忽视了“故事性”的构建。
 &lt;p&gt;举一个例子。我在课题开始的时候研究一款器件，我过分关注了如何优化器件的各种指标。但是当我考虑这款器件在系统中的使用时，我发现过分的器件指标优化并不能带来很好的系统性能提升。因此我尝试转换策略，开始思考如何通过优化器件的配合来实现更好的性能。最终也在其中发现了创新点。&lt;/p&gt;
 &lt;p&gt;因此我希望有一款软件可以帮助我实现这样的框架性、系统性构思，而这款软件就是PowerPoint。在科研项目的进程中，我会将项目的来龙去脉在PowerPoint中写清楚，并且不断优化，最终形成类似于项目汇报的PPT。通过这样的粗颗粒度记录，我在项目进程中会不断强化自己对项目的背景、意义等的整体性理解，而不至于过分陷于细节当中。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;h3&gt;&lt;a id=&#34;2%E3%80%81%E4%B8%AD%E9%A2%97%E7%B2%92%E5%BA%A6%E4%BD%BF%E7%94%A8-word%E7%9A%84%E8%AE%BA%E6%96%87%E6%A8%A1%E7%89%88%E7%BB%86%E5%8C%96&#34; class=&#34;anchor&#34; aria-hidden=&#34;true&#34;&gt;&lt;/a&gt;2、中颗粒度: 使用Word的论文模版细化&lt;/h3&gt;
+使用PowerPoint比较适合粗颗粒度的论文框架搭建，当我需要更细的记录实验阶段性成果时，我会使用Word的论文模版。
 &lt;p&gt;当利用PowerPoint搭建好初步论文框架后，我就会下载一个期刊/会议论文的Word模板来写论文的初稿。这个初稿在内容上我会严格按照论文的内容要求(摘要、介绍、背景、实现……)来写，在格式方面则比较随意。写论文初稿的时候常常还是科研项目的初/中期，很多实验还没有结果。因此在论文初稿写作中我就会先插入预期的实验成果(往往是各种图片)。&lt;/p&gt;
 &lt;p&gt;通过多个版本的迭代，当项目进展到后期的时候，我几乎已经有了现成的论文稿件。因为在写论文的过程中，我们的思路要依靠PowerPoint的“粗颗粒度”的指导，而这个“粗颗粒度”的PowerPoint同样也是在优化迭代过程中的。在项目后期，我发现论文和用于汇报的PPT都达到了比较高的水平。&lt;/p&gt;
 &lt;p&gt;除此之外，我往往会在项目进展不顺利的时候细化论文的写作。因为在写论文的时候往往伴随着对之前项目的总结，我会发现其实自己的成果也没那么差。而且写论文也在暗示着最终论文发表的诱惑，不得不说有一种潜移默化的激励作用。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;h3&gt;&lt;a id=&#34;3%E3%80%81%E7%BB%86%E9%A2%97%E7%B2%92%E5%BA%A6%E4%BD%BF%E7%94%A8-word%E7%9A%84%E5%A4%A7%E7%BA%B2%E7%89%88%E6%9C%AC%E8%A7%86%E5%9B%BE%E5%81%9A%E5%AE%9E%E9%AA%8C%E8%AE%B0%E5%BD%95&#34; class=&#34;anchor&#34; aria-hidden=&#34;true&#34;&gt;&lt;/a&gt;3、细颗粒度: 使用Word的大纲版本视图做实验记录&lt;/h3&gt;
+以上两点“中、细颗粒度”的文档优化周期往往是每周甚至是每半个月，而日常的科研进展记录，我则依赖于Word的大纲试图模式。
 &lt;p&gt;我首先会激活Word的“大纲视图”，因为这样我可以很方便的进行索引。除此之外，我会将这个Word设置为“Web Layout”，因为这样就可以不受排版的约束。例如当我有一个屏幕截图后，可以直接将图片拷贝到鼠标点击的位置而不是一个“奇奇怪怪”的位置(如果使用Print Layout)。为了方便区分不同的层级，我会为各层级的标题设置不同的颜色。&lt;/p&gt;
 &lt;p&gt;实验记录的整体框架与“中颗粒度”里的论文框架大致相同。比如论文中的某个章节需要设计某款器件，那么这一部分的大纲标题就用“器件设计V01”来命名。当我要做第二个版本的迭代时，我会直接拷贝“器件设计V01”并重命名为“器件设计Ｖ02”并在新版本中直接进行修改。&lt;/p&gt;
 &lt;p&gt;我会记录每一次迭代中产生的数据，并将实验数据按照“日期+序号”做编号，统一存在一个文件夹“Raw Data”中。这个文件夹十分重要，因此我会将该文件夹同步到网盘如Onedrive进行储存。为了方便数据的使用索引，我会在Word大纲专门建立一个“实验数据索引”章节，包含实验的名称、目的、备注等基本信息。&lt;/p&gt;
 &lt;p&gt;除此之外，在实验记录的第一页我还会建立一个“Meeting”章节。因为我每周会和导师有一次会议，因此在这个章节中我会记录本周的主要进展和问题方便和导师在会议中汇报。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;hr /&gt;
 &lt;p&gt;以上就是我在硕士毕业设计中常用的文档记录技巧。我个人认为其初步实现了一个相对系统的项目推进文档流程。当然在后面的博士学习中，我仍会不断的对其进行优化。&lt;/p&gt;
 &lt;p&gt;2022.03.31 苏黎世&lt;/p&gt;
 </description>
@@ -1117,7 +1120,8 @@ Zurich&lt;/p&gt;
 &lt;p&gt;吃完饭后，我们就来到了ETHZ的主楼。ETHZ主校区坐落在苏黎世的绝对市中心，离主火车站只有一站路的距离。ETHZ是为了振兴苏黎世的工业所兴建的，让我们面前的这座古朴建筑已经有百余年的历史了。教学主楼内部不仅有或大或小的教室，也有几个小餐厅、咖啡厅等等休闲场所，还有极富文艺气息的陈列画展。这学期，我会有一门课在教学主楼这里上。&lt;/p&gt;
 &lt;p&gt;而从教学主流内部穿过去，便到了主楼后部的巨大平台。这个平台下方是ETH的学生餐厅、健身俱乐部、学生用品超市等的所在地。而这个平台也会是学生聚会、午餐的绝佳场所。走到平台边缘放眼远眺，苏黎世老城区的风光尽收眼底。&lt;/p&gt;
 &lt;p&gt;可以看到，主楼其实是在一个小山坡上，要从主楼后部到主城区一个最方便的途径就是做颇具特色的小火车下山——这里我忘记照照片了，不过在ETHZ的官方宣传片里面可以看到（14s左右可以看到）。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;iframe src=&#34;//player.bilibili.com/player.html?aid=29813316&amp;amp;cid=51901659&amp;amp;page=1&#34; width=&#34;100%&#34; height=&#34;500&#34; frameborder=&#34;no&#34; scrolling=&#34;no&#34; allowfullscreen=&#34;allowfullscreen&#34;&gt; &lt;/iframe&gt;
+从主火车站做小火车到主楼，慢慢爬坡、慢慢欣赏风景、慢慢靠近一座学术殿堂。很幸运，我能来到这里。看看表，快要5点了，我们一行人在主楼说了再见。这就是我在苏黎世的第一天，期待未来在这里度过的留学日子。
 </description>
     </item>
     
@@ -1127,12 +1131,18 @@ Zurich&lt;/p&gt;
       <pubDate>Mon, 30 Sep 2019 00:00:00 +0000</pubDate>
       
       <guid>https://www.dayday.plus/blog/2019-12-11-%E9%80%89%E6%8B%A9%E7%84%A6%E8%99%91/</guid>
-      <description>&lt;!-- raw HTML omitted --&gt;
-&lt;!-- raw HTML omitted --&gt;
+      <description>&lt;img class=&#34;size-medium aligncenter&#34; src=&#34;https://i.loli.net/2019/12/11/zC7da4wb9Wqe1RI.png&#34; width=&#34;337&#34; height=&#34;399&#34; /&gt;
+&lt;blockquote&gt;In most financial settings, risk is a bad thing; you have to be paid to bear it. Investors in risky (high-beta) stocks demand higher expected rates of return. Highrisk capital investment projects have correspondingly high costs of capital andhave to beat higher hurdle rates to achieve positive NPV.
 &lt;p&gt;For options it’s the other way around. As we have just seen, options written on volatile assets are worth more than options written on safe assets. If you can understand and remember that one fact about options, you’ve come a long way.&lt;/p&gt;
-&lt;p&gt; &lt;!-- raw HTML omitted --&gt;&lt;/p&gt;
+&lt;p&gt; &lt;/blockquote&gt;&lt;/p&gt;
 &lt;p&gt;在苏黎世理工，选课非常自由。但究竟选择什么课，着实是一件令人头痛的事情——有趣的课程太多、自己了解的又太少。纠结再三，这学期我一共选了五门专业课。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;ul&gt;
+ 	&lt;li&gt;VLSI 1: From Architecture to VLSI and FPGAs&lt;/li&gt;
+ 	&lt;li&gt;Neuromorphic Engineering 1&lt;/li&gt;
+ 	&lt;li&gt;Introduction to Neuroinformatics&lt;/li&gt;
+ 	&lt;li&gt;Image Analysis and Computer Vision&lt;/li&gt;
+ 	&lt;li&gt;Bioelectronics and Biosensors&lt;/li&gt;
+&lt;/ul&gt;
 &lt;p&gt;我是这样思考我的选课方案的：我一方面不愿意抛弃本科的电路背景，因此选择了VLSI和Neuromorphic Engineering；又希望尽可能的了解与医学和神经科学交叉，因此选择了Bioelectronics和Neuroinformatics的课程；又忍不住选了一门Computer Vision了解一下时下最火的领域。&lt;/p&gt;
 &lt;p&gt;我对这个最终的选课方案也并非一直是满意的。学期前半段，我觉得自己的选课太偏实践，于是后悔为什么没有多选几门数学和Machine Learning的理论课程。学期后半段，又觉得自己的电路课程选的又太少，后悔自己应该更专一于自己最擅长的领域而不是太过于交叉。&lt;/p&gt;
 &lt;p&gt;对于未来研究方向选择的迷茫，从我的选课方案上就可见一斑。&lt;/p&gt;
@@ -1247,24 +1257,44 @@ Zurich&lt;/p&gt;
       <pubDate>Tue, 30 Oct 2018 00:00:00 +0000</pubDate>
       
       <guid>https://www.dayday.plus/blog/2018-10-30-%E5%81%B6%E9%81%87%E5%85%B0%E5%B7%9E/</guid>
-      <description>&lt;!-- raw HTML omitted --&gt;
+      <description>&lt;h3&gt;我为什么来兰州&lt;/h3&gt;
 &lt;p&gt;和兰州偶遇算得上一种缘分吧。各种阴差阳错让我来到了这座城市，主要目的却只有一个——再考一次GRE和TOEFL。&lt;/p&gt;
 &lt;p&gt;早在一个月前我就有再考一次GRE和TOEFL的打算了。那时我还在加拿大，并且提前订好了渥太华的考位。可谁知，当我风尘仆仆地从蒙特利尔感到渥太华后，在凌晨收到了ETS的邮件——GRE因为台风原因被取消了！而TOEFL则是快回国前考了一次，离心里预期又是一步之遥，只能重考。&lt;/p&gt;
 &lt;p&gt;国外随便注册的GRE和TOEFL考试，来到国内就变得异常紧俏。可能是因为西安高校众多，当我9月下旬查询10月份西安的考位时，竟然全部爆满！退而求其次，便不得不在西安周边的城市考试了。选项其实也不少：兰州、太原、成都、洛阳、绵阳、郑州——多亏了高铁，这些地方基本都在4小时的路程范围内。&lt;/p&gt;
 &lt;p&gt;最初我报的是成都的GRE和兰州的托福，可接近考试兰州又放出了一批GRE考位，为了减少折腾，我就把成都的GRE转考到了兰州。如此以来，26号和28号，三天我要同时面对GRE和TOEFL的洗礼！至于我为什么最初要报兰州和成都的考试呢？嘻嘻，这当然和我爱玩的性格分不开啦。但考虑到毕竟还是考试更重要些，才在最后将两场考试凑在一个城市的。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;h3&gt;来兰州的简要规划&lt;/h3&gt;
+在加拿大独自生活的三个月，确实使我能够更加自信地规划一次旅程了。
 &lt;p&gt;我觉得规划旅行最应该注意的有三点：怎么去，住在哪，想玩什么？&lt;/p&gt;
 &lt;p&gt;怎么去，就是交通了。我自然毫不犹豫的选择高铁，经济实惠、方便快捷。但要注意的是到站之后有没有去市区的车，好在兰州西站就在市区里，公交车非常方便。&lt;/p&gt;
 &lt;p&gt;住在哪，作为一个穷学生的我当然是选择青旅。考虑到GRE考场和托福考场在兰州的不同区（一个靠北、一个靠南），三天的住宿我选择了两家青旅，离考场都在半小时路程之内。在加拿大我使用过booking.com订过旅馆，感觉还不错，因此我继续使用booking.com完成了住宿的预定。我预定青旅的标准很简单：评分高自然是首要之事，评分高的不一定好，但评分低的一定很差！还有就是要住的方便，这也是青旅的很大优势。特别注意的一点是青旅一般都是合住，这个时候我往往会选择合住人数最少的房间。因为我觉得住青旅最恼人的事就是有人大半夜吵闹、或者起得很早之类的，一间房子人越少的话遇到这种情况的机会自然越低。&lt;/p&gt;
 &lt;p&gt;至于去哪里玩，我简单的在马蜂窝上搜索了一下，就列了一下清单~&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;img class=&#34;size-medium wp-image-266 aligncenter&#34; src=&#34;https://dayday.plus/wp-content/uploads/2018/10/IMG_8594_副本-1-268x300.jpg&#34; alt=&#34;&#34; width=&#34;268&#34; height=&#34;300&#34; /&gt;
 &lt;p&gt;名彻全国的兰州牛肉面自然要试一试，而各种兰州小吃可以再正宁路小吃街买到。马踏飞燕、黄河母亲像和中山桥，作为兰州的旅游符号，就如同西安的兵马俑一样，当然也要一睹尊容。而读者杂志则是承载了我的初高中回忆，必然也要走访一番。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;h3&gt;从西安到兰州&lt;/h3&gt;
+[gallery columns=&#34;2&#34; ids=&#34;269,270&#34;]
+&lt;p style=&#34;text-align: center;&#34;&gt;雨后的西安一片晴好，带来了古都冬季少有的蓝天。&lt;/p&gt;
+[gallery columns=&#34;2&#34; ids=&#34;272,274&#34;]
+&lt;p style=&#34;text-align: center;&#34;&gt;一张复兴号高铁票，载着我沿着古丝绸之路，继续向西。&lt;/p&gt;
+[gallery columns=&#34;2&#34; ids=&#34;271,273&#34;]
+&lt;p style=&#34;text-align: center;&#34;&gt;母亲河黄河，滋养了兰州也滋养了全国。&lt;/p&gt;
+[gallery columns=&#34;2&#34; ids=&#34;285,275&#34;]
+&lt;p style=&#34;text-align: center;&#34;&gt;读者杂志社又把我带回了高考前，老旧的中山桥见证了黄河与兰州的悠长故事。&lt;/p&gt;
+[gallery columns=&#34;2&#34; ids=&#34;291,292&#34;]
+&lt;p style=&#34;text-align: center;&#34;&gt;抓紧时间为临时抱佛脚，为考试做准备&lt;/p&gt;
+其实兰州真的是一个土里土气的城市，破旧的市容、混乱的街道，都让人爱不起来。但那条黄河却令我印象深刻。有篇游记里说得好——一条黄河让这座城市活了起来。
 &lt;p&gt;站在中山桥上，放眼望去，宽广的河面上是翻腾的河水。兹时秋分已过，河岸两侧的土山上，树木早已失去了葱翠之色。这里没有了当年课文中学到的纤夫木筏，但几只疾驰的快艇在翻涌的浪上披波而行，依然显得渺小。也许是我习惯了家乡平静的渭河，黄河的水量和湍急大大出乎我的意料。她就像是翻涌的血脉，让你觉得这座城市又是不断拼搏而又悦动的。&lt;/p&gt;
 &lt;p&gt;兴致一来，我用QQ音乐打开了黄河大合唱。这是一首多么富有韵味的歌啊。祖国受到侵略，需要壮士挥血撒泪，但词曲间又充满了欢快与乐观。两岸的高粱变成了宽敞的马路，河边的轻纱帐则变成了市民舞蹈的裙子。黄河母亲像旁，开着大喇叭放声歌唱的市民载歌载舞。要是在其他地方，我们说他扰民还来不及。但在黄河的背景下，这一切又显得如此和谐。沿着河岸，当地人排出几张桌子，沏上绿茶、端几碗酿皮，侃天聊乐，粗糙简陋但质朴纯粹。&lt;/p&gt;
 &lt;p&gt;来自黄土高原边陲的我心生了一种强烈的依附感，这种感觉当然来自于伟大的母亲河。黄河就像是一条纽带，联系着兰州人、北方人和无数炎黄子孙们。也许他们说着不同的方言，有着不同的习俗。但看到黄河，他们有了共同的母亲。那座流淌在他们家乡旁边的河流，不但陪伴着他们、也陪伴了他们的父亲母亲，更陪伴了中华大地几千年。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;h3&gt;费用统计&lt;/h3&gt;
+我特意统计了一下我这次兰州之旅的花费。恩，对于我这样的穷学生还是可以接受的 :-)
+&lt;p style=&#34;text-align: center;&#34;&gt;往返高铁  174.5 * 2 = 349.0&lt;/p&gt;
+&lt;p style=&#34;text-align: center;&#34;&gt;市区内交通  ~10&lt;/p&gt;
+&lt;p style=&#34;text-align: center;&#34;&gt;餐饮 136.5 (原谅我是一个吃货...)&lt;/p&gt;
+&lt;p style=&#34;text-align: center;&#34;&gt;住宿 80 + 55 *2 = 190&lt;/p&gt;
+&lt;p style=&#34;text-align: center;&#34;&gt;其他(零食etc) 20&lt;/p&gt;
+&lt;p style=&#34;text-align: center;&#34;&gt;总计 705.5&lt;/p&gt;
+&lt;h3&gt;最后&lt;/h3&gt;
+因为GRE和TOEFL，我来到了这里。其实还是怪自己平时没有在这上面下狠功夫，不过自我感觉这次考完会和这两门考试彻底分手了。如果让我给学弟学妹建议的话，一定要早点着手并重视英语考试！
 &lt;p&gt;至于兰州，则因为黄河让我极有认同感。我爱西北的一切，也许她荒凉、破败，但那里是生我养我的地方。&lt;/p&gt;
 &lt;p&gt; &lt;/p&gt;
 </description>

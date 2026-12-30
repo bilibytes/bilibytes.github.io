@@ -61,7 +61,7 @@
 旅行记录个人相册">
 	<meta property="og:locale" content="zh">
 	<meta property="og:type" content="article">
-		<meta property="article:modified_time" content="2026-12-29T10:47:16+01:00">
+		<meta property="article:modified_time" content="2026-12-30T08:32:32+01:00">
 
 
 	<meta name="twitter:card" content="summary">
@@ -99,7 +99,7 @@
   "wordCount" : "57",
   "inLanguage": "en",
   "datePublished": "0001-01-01T00:00:00Z",
-  "dateModified": "2026-12-29T10:47:16.208014+01:00",
+  "dateModified": "2026-12-30T08:32:32.807684+01:00",
   "author":{
     "@type": "Person",
     "name": "DayDay.Plus"
@@ -247,12 +247,13 @@ img {
 3. 常住地可以留空到访年份，再加一栏写常住时段。
    示例：[苏黎世|Zürich|瑞士|欧洲|47.377|8.541||2019 年起]
    若坐标只是区域级近似位置，可在常住时段之后再加 |true。没有常住时段时留空该栏。
-4. 现有分区为中国、欧洲、美洲、非洲。所有地点都在全球视图显示。
+4. 地图分区可填亚洲、欧洲、非洲、北美洲、南美洲、大洋洲或南极洲。国家或地区另填，例如「中国|亚洲」。所有地点都在全球视图显示。
    保存后刷新旅行页查看。
    本页需要启用 Hugo 配置 markup.goldmark.renderer.unsafe = true。
    -->
 <div class="footprints-app">
 <script type="text/plain" id="places-data">
+[伊斯坦布尔|Istanbul|土耳其|欧洲|41.0082|28.9784|2024]
 [龙疆|Lungern|瑞士|欧洲|46.78578|8.15984|2020]
 [布里格尔斯|Brigels|瑞士|欧洲|46.76741|9.06223|2020]
 [柏林|Berlin|德国|欧洲|52.52000|13.40500|2024]
@@ -306,10 +307,10 @@ img {
 [圣彼得堡|Saint Petersburg|俄罗斯|欧洲|59.934|30.335|2016]
 [莫斯科|Moscow|俄罗斯|欧洲|55.756|37.617|2016]
 [布达佩斯|Budapest|匈牙利|欧洲|47.498|19.04|2024]
-[多伦多|Toronto|加拿大|美洲|43.653|-79.383|2018]
-[蒙特利尔|Montréal|加拿大|美洲|45.502|-73.567|2018]
-[渥太华|Ottawa|加拿大|美洲|45.422|-75.697|2018]
-[舍布鲁克|Sherbrooke|加拿大|美洲|45.404|-71.892|2018]
+[多伦多|Toronto|加拿大|北美洲|43.653|-79.383|2018]
+[蒙特利尔|Montréal|加拿大|北美洲|45.502|-73.567|2018]
+[渥太华|Ottawa|加拿大|北美洲|45.422|-75.697|2018]
+[舍布鲁克|Sherbrooke|加拿大|北美洲|45.404|-71.892|2018]
 [卡萨布兰卡|Casablanca|摩洛哥|非洲|33.574|-7.59|2025]
 </script>
 <style>
@@ -317,14 +318,13 @@ img {
   container-type: inline-size;
   color: var(--ink);
   color-scheme: light dark;
-  --paper: #f9faf6; --panel: #fff; --ink: #202922; --muted: #526359; --line: #dce4da;
+  --paper: #f9faf6; --panel: #fff; --ink: #202922; --muted: #526359; --empty-tab: #717674; --line: #dce4da;
   --green: #245444; --pale: #e8f1e9; --map: #edf3ed; --grid: #dce6db; --dot: #9eafa2;
   --coast: #bdccbe; --coast-line: #9aaea1; --border-line: #788e80; --visit: #b42e2b; --home: #225e48; --halo: #fcfff9;
-  font-family: "Inter", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   .footprints-app {
-    --paper: #171e1a; --panel: #202924; --ink: #edf5ed; --muted: #b4c4b8; --line: #39493f;
+    --paper: #171e1a; --panel: #202924; --ink: #edf5ed; --muted: #b4c4b8; --empty-tab: #a5aaa8; --line: #39493f;
     --green: #b4dbbf; --pale: #2e4337; --map: #23312b; --grid: #32463b; --dot: #6d8776;
     --coast: #536b5b; --coast-line: #6f8b7b; --border-line: #8ba697; --visit: #ff9b93; --home: #aedbbb; --halo: #26342d;
   }
@@ -351,6 +351,8 @@ img {
   border: 1px solid transparent; background: transparent; padding: 7px 10px; border-radius: 7px; min-height: 36px; font-size: .875rem;
 }
 .footprints-app .regions button[aria-pressed=true] { background: var(--pale); color: var(--green); font-weight: 700; }
+.footprints-app .regions button[data-empty] { color: var(--empty-tab); }
+.footprints-app .regions button[data-empty][aria-pressed=true] { background: var(--line); }
 .footprints-app .regions button:hover, .footprints-app .controls button:hover { border-color: var(--line); }
 .footprints-app .controls { display: flex; gap: 3px; }
 .footprints-app .controls button { border-color: var(--line); min-width: 34px; }
@@ -379,7 +381,7 @@ img {
 .footprints-app .places button span { font-weight: 600; }
 .footprints-app .places button small { color: var(--muted); font-size: .875rem; text-align: right; }
 .footprints-app .places .home-label { display: inline-flex; align-items: center; gap: 4px; color: var(--home); flex-shrink: 0; }
-.footprints-app .places .home-label span { font: 700 1.1em/1 system-ui, sans-serif; }
+.footprints-app .places .home-label span { font-weight: 700; font-size: 1.1em; line-height: 1; }
 .footprints-app .empty { color: var(--muted); padding: 13px 7px; }
 .footprints-app .footer { justify-content: flex-start; flex-wrap: wrap; gap: 12px 21px; padding: 24px 0 33px; color: var(--muted); font-size: .875rem; }
 @container (max-width: 850px) {
@@ -483,10 +485,13 @@ places.sort((first, second) =>
 );
 const views = {
   "全球": {center: [0, 0], span: [365, 150]},
-  "中国": {center: [105, 35], span: [66, 44]},
+  "亚洲": {center: [98, 34], span: [156, 105]},
   "欧洲": {center: [14, 48], span: [63, 34]},
-  "美洲": {center: [-82, 14], span: [120, 115]},
-  "非洲": {center: [16, 4], span: [86, 79]}
+  "非洲": {center: [16, 4], span: [86, 79]},
+  "北美洲": {center: [-101, 45], span: [168, 94]},
+  "南美洲": {center: [-60, -22], span: [65, 77]},
+  "大洋洲": {center: [149, -22], span: [91, 65]},
+  "南极洲": {center: [0, -72], span: [365, 52]}
 };
 const canvas = byId("map");
 const ctx = canvas.getContext("2d");
@@ -526,9 +531,14 @@ for (const [value, label] of [[places.length, "地点"], [new Set(places.map(pla
   stat.append(make("dt", label), make("dd", value));
   byId("stats").append(stat);
 }
+const visitedRegions = new Set(places.map(place => place.region));
 for (const name of Object.keys(views)) {
   const button = make("button", name);
   button.type = "button";
+  if (name !== "全球" && !visitedRegions.has(name)) {
+    button.setAttribute("data-empty", "");
+    button.title = "暂无足迹";
+  }
   button.addEventListener("click", () => {
     region = name;
     search.value = "";
@@ -666,7 +676,8 @@ function draw() {
   ctx.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
   targets = [];
   let selectedMarker;
-  for (const place of visible) {
+  const mapPlaces = search.value.trim() ? visible : places;
+  for (const place of mapPlaces) {
     const [x, y] = project(place.lon, place.lat);
     if (x < -8 || x > width + 8 || y < -8 || y > height + 8) continue;
     const marker = {x, y, place};
@@ -708,7 +719,9 @@ function renderList() {
     list.append(row);
   }
   if (!visible.length) {
-    const empty = make("li", "没有符合条件的地点。");
+    const empty = make("li", region !== "全球" && !visitedRegions.has(region)
+      ? "这个大洲暂无足迹。"
+      : "没有符合条件的地点。");
     empty.className = "empty";
     list.append(empty);
   }

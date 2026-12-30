@@ -1134,7 +1134,7 @@ Zurich&lt;/p&gt;
       
       <guid>https://www.dayday.plus/blog/2022-06-22-%E5%8A%AA%E5%8A%9B%E4%B8%8E%E7%94%9F%E6%B4%BB/</guid>
       <description>&lt;p&gt;偶然在B站看到了一则视频-《台北市长柯文哲给医科生的毕业赠言》，视频如下。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;iframe src=&#34;//player.bilibili.com/player.html?aid=897271295&amp;bvid=BV14A4y1o72v&amp;cid=740399578&amp;page=1&#34; scrolling=&#34;no&#34; border=&#34;0&#34; frameborder=&#34;no&#34; framespacing=&#34;0&#34; allowfullscreen=&#34;true&#34; width=&#34;100%&#34;&gt; &lt;/iframe&gt;
 &lt;p&gt;视频分享的很多观点，与我现在的想法出奇的一致。比如“专注的把每件事做到最好”，柯举得是自己的例子。当时一所医院聘请他去当院长，就是因为当他做主治医师的时候，把叶克膜团队做到了全球顶尖；后来推进器官捐赠移植系统时，又做到了世界领先。那所意愿的领导尽管与柯并无交情，但就是看中了他无论做什么事情，都会做到Top才愿意聘用他。&lt;/p&gt;
 &lt;p&gt;当然，对于柯文哲这种“牛人”的要求是做到世界领先，但对于普通人也有启发意义——尽可能的做到集体领先更加重要。记得当时我们学校招生官回答过一个学生问题“你们学校是更加愿意录取清华大学的中等水平学生还是普通学校的顶尖学生呢？”，这位招生官的回答是“有选择的情况下，我们会录取普通学校的顶尖学生，一方面是为了生源的多样性，也是因为在一个群体里的顶尖学生更能反映潜力”。&lt;/p&gt;
 &lt;p&gt;这或许是社会上的普遍现象。但我觉得这并不是“宁为鸡头、不为凤尾”，而是一种“长线努力”重要性的体现。在我求学途中，不乏一些“能力出众”的同学。但回过头毕业来看，这些“能力出众”在真正的世界顶尖面前确实算不上什么。真正想要做到一行的领袖，绝大多数人都需要通过“长线努力”来实现。而处在集体当中的领先，就是说明了这个人拥有“长线努力”需要的最重要的品质——坚持。当然，即使处在集体中游，“长线努力”也大有裨益，但在一些简单粗暴的招生招聘过程中，“坚持”的品质反而不太好体现了。&lt;/p&gt;
@@ -1247,20 +1247,23 @@ Zurich&lt;/p&gt;
       <guid>https://www.dayday.plus/blog/2022-04-01-%E7%A7%91%E7%A0%94%E9%A1%B9%E7%9B%AE%E6%8E%A8%E8%BF%9B%E4%B8%AD%E7%94%B1%E7%B2%97%E5%88%B0%E7%BB%86%E7%9A%84%E6%96%87%E6%A1%A3%E8%AE%B0%E5%BD%95/</guid>
       <description>&lt;p&gt;当科研构思和计划书已经初步确定，项目进行到实际推进过程中的时候，我们该如何合理的使用文档记录项目进展呢?这里我初步介绍一下我在硕士毕业论文期间采用的策略，希望能和大家交流分享。&lt;/p&gt;
 &lt;p&gt;首先需要明确的是，科研项目的最终目的是什么?对于大部分的科研新手来说，这个目的无疑是发表论文。因此我们的文档要求一定要根据“发表论文”这个目标进行优化。在硕士论文过程中，我利用了两款常用软件，依据粗、中、细三种“颗粒度”的大小来记录科研进展。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;hr /&gt;
+&lt;h3&gt;&lt;a id=&#34;1%E3%80%81%E7%B2%97%E9%A2%97%E7%B2%92%E5%BA%A6%E4%BD%BF%E7%94%A8-powerpoint%E8%BF%9B%E8%A1%8C%E6%90%AD%E5%BB%BA%E6%96%87%E7%AB%A0%E6%A1%86%E6%9E%B6&#34; class=&#34;anchor&#34; aria-hidden=&#34;true&#34;&gt;&lt;/a&gt;1、粗颗粒度: 使用PowerPoint进行搭建文章框架&lt;/h3&gt;
+我认为一篇优秀的科研论文需要有很好的“故事性”，即论文关注的问题起因和动机如何、研究现状如何、自己的论文如何作出了贡献、贡献的意义又是什么…？在我做科研的时候，比较容易陷入具体研究问题的细节当中，而忽视了“故事性”的构建。
 &lt;p&gt;举一个例子。我在课题开始的时候研究一款器件，我过分关注了如何优化器件的各种指标。但是当我考虑这款器件在系统中的使用时，我发现过分的器件指标优化并不能带来很好的系统性能提升。因此我尝试转换策略，开始思考如何通过优化器件的配合来实现更好的性能。最终也在其中发现了创新点。&lt;/p&gt;
 &lt;p&gt;因此我希望有一款软件可以帮助我实现这样的框架性、系统性构思，而这款软件就是PowerPoint。在科研项目的进程中，我会将项目的来龙去脉在PowerPoint中写清楚，并且不断优化，最终形成类似于项目汇报的PPT。通过这样的粗颗粒度记录，我在项目进程中会不断强化自己对项目的背景、意义等的整体性理解，而不至于过分陷于细节当中。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;h3&gt;&lt;a id=&#34;2%E3%80%81%E4%B8%AD%E9%A2%97%E7%B2%92%E5%BA%A6%E4%BD%BF%E7%94%A8-word%E7%9A%84%E8%AE%BA%E6%96%87%E6%A8%A1%E7%89%88%E7%BB%86%E5%8C%96&#34; class=&#34;anchor&#34; aria-hidden=&#34;true&#34;&gt;&lt;/a&gt;2、中颗粒度: 使用Word的论文模版细化&lt;/h3&gt;
+使用PowerPoint比较适合粗颗粒度的论文框架搭建，当我需要更细的记录实验阶段性成果时，我会使用Word的论文模版。
 &lt;p&gt;当利用PowerPoint搭建好初步论文框架后，我就会下载一个期刊/会议论文的Word模板来写论文的初稿。这个初稿在内容上我会严格按照论文的内容要求(摘要、介绍、背景、实现……)来写，在格式方面则比较随意。写论文初稿的时候常常还是科研项目的初/中期，很多实验还没有结果。因此在论文初稿写作中我就会先插入预期的实验成果(往往是各种图片)。&lt;/p&gt;
 &lt;p&gt;通过多个版本的迭代，当项目进展到后期的时候，我几乎已经有了现成的论文稿件。因为在写论文的过程中，我们的思路要依靠PowerPoint的“粗颗粒度”的指导，而这个“粗颗粒度”的PowerPoint同样也是在优化迭代过程中的。在项目后期，我发现论文和用于汇报的PPT都达到了比较高的水平。&lt;/p&gt;
 &lt;p&gt;除此之外，我往往会在项目进展不顺利的时候细化论文的写作。因为在写论文的时候往往伴随着对之前项目的总结，我会发现其实自己的成果也没那么差。而且写论文也在暗示着最终论文发表的诱惑，不得不说有一种潜移默化的激励作用。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;h3&gt;&lt;a id=&#34;3%E3%80%81%E7%BB%86%E9%A2%97%E7%B2%92%E5%BA%A6%E4%BD%BF%E7%94%A8-word%E7%9A%84%E5%A4%A7%E7%BA%B2%E7%89%88%E6%9C%AC%E8%A7%86%E5%9B%BE%E5%81%9A%E5%AE%9E%E9%AA%8C%E8%AE%B0%E5%BD%95&#34; class=&#34;anchor&#34; aria-hidden=&#34;true&#34;&gt;&lt;/a&gt;3、细颗粒度: 使用Word的大纲版本视图做实验记录&lt;/h3&gt;
+以上两点“中、细颗粒度”的文档优化周期往往是每周甚至是每半个月，而日常的科研进展记录，我则依赖于Word的大纲试图模式。
 &lt;p&gt;我首先会激活Word的“大纲视图”，因为这样我可以很方便的进行索引。除此之外，我会将这个Word设置为“Web Layout”，因为这样就可以不受排版的约束。例如当我有一个屏幕截图后，可以直接将图片拷贝到鼠标点击的位置而不是一个“奇奇怪怪”的位置(如果使用Print Layout)。为了方便区分不同的层级，我会为各层级的标题设置不同的颜色。&lt;/p&gt;
 &lt;p&gt;实验记录的整体框架与“中颗粒度”里的论文框架大致相同。比如论文中的某个章节需要设计某款器件，那么这一部分的大纲标题就用“器件设计V01”来命名。当我要做第二个版本的迭代时，我会直接拷贝“器件设计V01”并重命名为“器件设计Ｖ02”并在新版本中直接进行修改。&lt;/p&gt;
 &lt;p&gt;我会记录每一次迭代中产生的数据，并将实验数据按照“日期+序号”做编号，统一存在一个文件夹“Raw Data”中。这个文件夹十分重要，因此我会将该文件夹同步到网盘如Onedrive进行储存。为了方便数据的使用索引，我会在Word大纲专门建立一个“实验数据索引”章节，包含实验的名称、目的、备注等基本信息。&lt;/p&gt;
 &lt;p&gt;除此之外，在实验记录的第一页我还会建立一个“Meeting”章节。因为我每周会和导师有一次会议，因此在这个章节中我会记录本周的主要进展和问题方便和导师在会议中汇报。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;hr /&gt;
 &lt;p&gt;以上就是我在硕士毕业设计中常用的文档记录技巧。我个人认为其初步实现了一个相对系统的项目推进文档流程。当然在后面的博士学习中，我仍会不断的对其进行优化。&lt;/p&gt;
 &lt;p&gt;2022.03.31 苏黎世&lt;/p&gt;
 </description>
@@ -1491,10 +1494,10 @@ Zurich&lt;/p&gt;
       <pubDate>Tue, 19 May 2020 00:00:00 +0000</pubDate>
       
       <guid>https://www.dayday.plus/blog/2020-05-19-%E5%B0%8F%E6%84%9F%E4%B8%80%E5%88%99/</guid>
-      <description>&lt;p&gt;&lt;!-- raw HTML omitted --&gt;麻木惶恐&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;
-&lt;p&gt;&lt;!-- raw HTML omitted --&gt;执着牛耳挥霍生命&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;
-&lt;p&gt;&lt;!-- raw HTML omitted --&gt;罢了 随波逐流&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;
-&lt;p&gt;&lt;!-- raw HTML omitted --&gt;扎醒的梦&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;
+      <description>&lt;p&gt;&lt;em&gt;麻木惶恐&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;执着牛耳挥霍生命&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;罢了 随波逐流&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;扎醒的梦&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;人的向往，来自于自卑。&lt;/p&gt;
 &lt;p&gt;贫穷之人向往财富，渺小之人向往功名。&lt;/p&gt;
 &lt;p&gt;天真的人，换了一个又一个梦；&lt;/p&gt;
@@ -1521,7 +1524,8 @@ Zurich&lt;/p&gt;
 &lt;p&gt;吃完饭后，我们就来到了ETHZ的主楼。ETHZ主校区坐落在苏黎世的绝对市中心，离主火车站只有一站路的距离。ETHZ是为了振兴苏黎世的工业所兴建的，让我们面前的这座古朴建筑已经有百余年的历史了。教学主楼内部不仅有或大或小的教室，也有几个小餐厅、咖啡厅等等休闲场所，还有极富文艺气息的陈列画展。这学期，我会有一门课在教学主楼这里上。&lt;/p&gt;
 &lt;p&gt;而从教学主流内部穿过去，便到了主楼后部的巨大平台。这个平台下方是ETH的学生餐厅、健身俱乐部、学生用品超市等的所在地。而这个平台也会是学生聚会、午餐的绝佳场所。走到平台边缘放眼远眺，苏黎世老城区的风光尽收眼底。&lt;/p&gt;
 &lt;p&gt;可以看到，主楼其实是在一个小山坡上，要从主楼后部到主城区一个最方便的途径就是做颇具特色的小火车下山——这里我忘记照照片了，不过在ETHZ的官方宣传片里面可以看到（14s左右可以看到）。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;iframe src=&#34;//player.bilibili.com/player.html?aid=29813316&amp;amp;cid=51901659&amp;amp;page=1&#34; width=&#34;100%&#34; height=&#34;500&#34; frameborder=&#34;no&#34; scrolling=&#34;no&#34; allowfullscreen=&#34;allowfullscreen&#34;&gt; &lt;/iframe&gt;
+从主火车站做小火车到主楼，慢慢爬坡、慢慢欣赏风景、慢慢靠近一座学术殿堂。很幸运，我能来到这里。看看表，快要5点了，我们一行人在主楼说了再见。这就是我在苏黎世的第一天，期待未来在这里度过的留学日子。
 </description>
     </item>
     
@@ -1531,12 +1535,18 @@ Zurich&lt;/p&gt;
       <pubDate>Mon, 30 Sep 2019 00:00:00 +0000</pubDate>
       
       <guid>https://www.dayday.plus/blog/2019-12-11-%E9%80%89%E6%8B%A9%E7%84%A6%E8%99%91/</guid>
-      <description>&lt;!-- raw HTML omitted --&gt;
-&lt;!-- raw HTML omitted --&gt;
+      <description>&lt;img class=&#34;size-medium aligncenter&#34; src=&#34;https://i.loli.net/2019/12/11/zC7da4wb9Wqe1RI.png&#34; width=&#34;337&#34; height=&#34;399&#34; /&gt;
+&lt;blockquote&gt;In most financial settings, risk is a bad thing; you have to be paid to bear it. Investors in risky (high-beta) stocks demand higher expected rates of return. Highrisk capital investment projects have correspondingly high costs of capital andhave to beat higher hurdle rates to achieve positive NPV.
 &lt;p&gt;For options it’s the other way around. As we have just seen, options written on volatile assets are worth more than options written on safe assets. If you can understand and remember that one fact about options, you’ve come a long way.&lt;/p&gt;
-&lt;p&gt; &lt;!-- raw HTML omitted --&gt;&lt;/p&gt;
+&lt;p&gt; &lt;/blockquote&gt;&lt;/p&gt;
 &lt;p&gt;在苏黎世理工，选课非常自由。但究竟选择什么课，着实是一件令人头痛的事情——有趣的课程太多、自己了解的又太少。纠结再三，这学期我一共选了五门专业课。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;ul&gt;
+ 	&lt;li&gt;VLSI 1: From Architecture to VLSI and FPGAs&lt;/li&gt;
+ 	&lt;li&gt;Neuromorphic Engineering 1&lt;/li&gt;
+ 	&lt;li&gt;Introduction to Neuroinformatics&lt;/li&gt;
+ 	&lt;li&gt;Image Analysis and Computer Vision&lt;/li&gt;
+ 	&lt;li&gt;Bioelectronics and Biosensors&lt;/li&gt;
+&lt;/ul&gt;
 &lt;p&gt;我是这样思考我的选课方案的：我一方面不愿意抛弃本科的电路背景，因此选择了VLSI和Neuromorphic Engineering；又希望尽可能的了解与医学和神经科学交叉，因此选择了Bioelectronics和Neuroinformatics的课程；又忍不住选了一门Computer Vision了解一下时下最火的领域。&lt;/p&gt;
 &lt;p&gt;我对这个最终的选课方案也并非一直是满意的。学期前半段，我觉得自己的选课太偏实践，于是后悔为什么没有多选几门数学和Machine Learning的理论课程。学期后半段，又觉得自己的电路课程选的又太少，后悔自己应该更专一于自己最擅长的领域而不是太过于交叉。&lt;/p&gt;
 &lt;p&gt;对于未来研究方向选择的迷茫，从我的选课方案上就可见一斑。&lt;/p&gt;
@@ -1575,7 +1585,9 @@ Zurich&lt;/p&gt;
 &lt;p&gt;《晏子春秋》中“橘生淮南则为橘，生于淮北则为枳”大致提到了地域的作用。中国现在是快速发展的新型经济体，制度法律、社会保障难免不完善、不健全，容易给人一种不稳定的焦虑之感；而西方发达社会则已经稳定而成熟。所以，想要逃避“焦虑”，移民西方过稳定的生活同样是一种方法。&lt;/p&gt;
 &lt;p&gt;……&lt;/p&gt;
 &lt;p&gt;只要世界一天不按你的心意运行，前文所说的矛盾就会一直存在。不得不佩服现在一些互联网营销号的营销能力，“稳、准、狠”地抓住了当代青年的软肋而“贩卖焦虑”。我从亲身经历出发解释了为什么这么多人有切身体会之感，也用古今中外的几个例子给出了摆脱“焦虑”的方法。所以说，焦虑的你并不是时代抛弃了你，也不是同龄人抛弃了你，其实是“你自己抛弃了你自己”。毕竟，“摆脱焦虑后的幸福生活”才是大多数社会人想要的。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;ol&gt;
+ 	&lt;li style=&#34;text-indent: 2em;&#34;&gt;&lt;a href=&#34;https://www.zhihu.com/question/338266265/answer/772811276&#34;&gt;如何看待华中某科技大学表白墙某条征友要求女生加权88+？&lt;/a&gt;&lt;/li&gt;
+&lt;/ol&gt;
 </description>
     </item>
     
@@ -1704,21 +1716,30 @@ Zurich&lt;/p&gt;
       <guid>https://www.dayday.plus/blog/2019-01-25-%E9%9D%9E%E6%9A%B4%E5%8A%9B%E6%B2%9F%E9%80%9A%E5%A6%82%E4%BD%95%E5%90%88%E7%90%86%E7%9A%84%E8%A1%A8%E8%BE%BE%E8%87%AA%E5%B7%B1%E7%9A%84%E9%9C%80%E8%A6%81/</guid>
       <description>&lt;p&gt;“非暴力沟通”强调人与人之间的沟通要充满爱和理解。它指导着我们转变谈话和聆听的方式。但是在现实中，人们常常难以进行愉悦和高效的交流，甚至因此陷入抱怨和冲突。那么如何有效的和他人进行交流，尤其是表达出自己的需要呢？《非暴力沟通》这本书给出了一种有效的方式。&lt;/p&gt;
 &lt;p&gt;作者马歇尔·卢森认为交流中的抱怨和冲突由于“爱被蒙蔽”造成的，具体的诱因主要有以下几点：&lt;/p&gt;
-&lt;p&gt;&lt;!-- raw HTML omitted --&gt;1 道德评判。&lt;!-- raw HTML omitted --&gt;我们的语言中往往反映着我们的价值观和需要，因此在不经意间我们对于他人的行为产生了不必要的评论。不幸的是，这样的评论往往不够客观，并因此招致敌意。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
-&lt;p&gt;&lt;!-- raw HTML omitted --&gt;3 回避责任。&lt;!-- raw HTML omitted --&gt;我们的负面感受，常常是因为自己的需求没有得到妥善满足造成的，而往往不是因为别人的行为造成的。可是大多数人，将负面情绪归罪到了别人身上，而不是归罪到自己需求没有得到满足而产生的“抱怨”！&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;p&gt;&lt;strong&gt;1 道德评判。&lt;/strong&gt;我们的语言中往往反映着我们的价值观和需要，因此在不经意间我们对于他人的行为产生了不必要的评论。不幸的是，这样的评论往往不够客观，并因此招致敌意。&lt;/p&gt;
+&lt;p style=&#34;padding-left: 30px;&#34;&gt;【示例】男生A觉得“女孩A有些丑”。可事实是这样的吗？男生B立即反驳道“我觉得女孩A还不错啊”。实际上，男生A、B都在语言中暗含了自己的审美标准。更准确的表达应该是“女生A是否对自己有足够的吸引力”。&lt;strong&gt; &lt;/strong&gt;&lt;/p&gt;
+&lt;strong&gt;2 进行比较。&lt;/strong&gt;作者丹·格林伯格在《让自己过上悲惨生活》中的“比较实验”举例，告诉我们比较往往会蒙蔽我们对人对己的爱意。
+&lt;p&gt;&lt;strong&gt;3 回避责任。&lt;/strong&gt;我们的负面感受，常常是因为自己的需求没有得到妥善满足造成的，而往往不是因为别人的行为造成的。可是大多数人，将负面情绪归罪到了别人身上，而不是归罪到自己需求没有得到满足而产生的“抱怨”！&lt;/p&gt;
+&lt;p style=&#34;padding-left: 30px;&#34;&gt;【示例】“你（同事A）将公司机密文件放在了会议室。太令我（同事B）失望了。”这句话意味着是同事A的行为导致了同时B的感受，可事实是这样吗？导致B失望的原因应该是机密文件不应该放在会议室。所以同事B可以这样表述来避免不必要的冲突：“你将公司机密文件放在了会议室，我很失望。因为我希望重要文件能够被妥善保管”。&lt;/p&gt;
+&lt;strong&gt;4 强人所难。&lt;/strong&gt;很多人并不能很好的区分“请求”和“命令”。我们对别人的“请求”往往暗含威胁：如果不配合，往往会受到惩罚。而“非暴力沟通”强调重视每个人的需要，尽可能的避免“命令”的产生。
 &lt;p&gt;“非暴力沟通”至少包含“表达”和“倾听”两个方面。这里我们暂且关注和“表达”相关的部分。受到四个诱因的启发，如果我们能克服或者利用“爱的蒙蔽”，是不是就能更搞高效的表达自己的需要呢？答案是肯定的。这种作者马歇尔·卢森堡将归结出非暴力沟通模式的四个要点：&lt;/p&gt;
-&lt;p&gt;&lt;!-- raw HTML omitted --&gt;1 观察，&lt;!-- raw HTML omitted --&gt;留意发生的事情。此刻我们观察到什么？注意区分&lt;!-- raw HTML omitted --&gt;观察&lt;!-- raw HTML omitted --&gt;和&lt;!-- raw HTML omitted --&gt;评论&lt;!-- raw HTML omitted --&gt;。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
-&lt;p&gt;&lt;!-- raw HTML omitted --&gt;2 感受，&lt;!-- raw HTML omitted --&gt;表达感受。区分&lt;!-- raw HTML omitted --&gt;感受&lt;!-- raw HTML omitted --&gt;和&lt;!-- raw HTML omitted --&gt;想法&lt;!-- raw HTML omitted --&gt;，适当的&lt;!-- raw HTML omitted --&gt;示弱&lt;!-- raw HTML omitted --&gt;有助于解决冲突。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
-&lt;p&gt;&lt;!-- raw HTML omitted --&gt;3 需要，&lt;!-- raw HTML omitted --&gt;说出哪些需要导致那样的感受。我们可以通过“我（感到）&amp;hellip;因为我&amp;hellip;”这种表达方式来认识感受和自身的关系。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;p&gt;&lt;strong&gt;1 观察，&lt;/strong&gt;留意发生的事情。此刻我们观察到什么？注意区分&lt;span style=&#34;text-decoration: underline;&#34;&gt;观察&lt;/span&gt;和&lt;span style=&#34;text-decoration: underline;&#34;&gt;评论&lt;/span&gt;。&lt;/p&gt;
+&lt;p style=&#34;padding-left: 30px;&#34;&gt;【示例1】“他做过挺没道德的事情的”。这句话暗含了自己的评论。可是每个人对“道德与否”的尺度都有所不同，自己的观察也未必全面和准确。这样的评论很容易造成不必要的反驳和非议。可以这么说：“我昨天早上看见他在共享单车上加了私锁”。&lt;/p&gt;
+&lt;p style=&#34;padding-left: 30px;&#34;&gt;【示例2】“同学A总是迟到”。这句话暗含了自己的评论。“总是”是一个尺度模糊的词，而且自己的观察也具有不全面性。这样的评论容易让同学A产生排斥的情绪。可以这么说：“上周5天中，他有四天都迟到了”。&lt;/p&gt;
+可以看出，“观察”应该是客观的，而不带有自己的评论。我们没有必要在“观察”上就带上有色眼镜，而造成不必要的麻烦。
+&lt;p&gt;&lt;strong&gt;2 感受，&lt;/strong&gt;表达感受。区分&lt;span style=&#34;text-decoration: underline;&#34;&gt;感受&lt;/span&gt;和&lt;span style=&#34;text-decoration: underline;&#34;&gt;想法&lt;/span&gt;，适当的&lt;span style=&#34;text-decoration: underline;&#34;&gt;示弱&lt;/span&gt;有助于解决冲突。&lt;/p&gt;
+&lt;p style=&#34;padding-left: 30px;&#34;&gt;【示例1】气急败坏时，你会对别人怒气冲冲的说“你真可恶”。实际上，这并没有表达自己的感受，而只是说出了自己的想法。可以这样说“我有些烦躁”。&lt;/p&gt;
+&lt;p style=&#34;padding-left: 30px;&#34;&gt;【示例2】“我觉得你不爱我”。这句话同样只是说出了自己的想法，而没有提及自己的感受。可以这样说“我很伤心”。&lt;/p&gt;
+可以看出，表达自己首先要能说出自己的感受。同时，适当的示弱其实也是利用“进行比较”适当的弱化了冲突。
+&lt;p&gt;&lt;strong&gt;3 需要，&lt;/strong&gt;说出哪些需要导致那样的感受。我们可以通过“我（感到）&amp;hellip;因为我&amp;hellip;”这种表达方式来认识感受和自身的关系。&lt;/p&gt;
+&lt;p style=&#34;padding-left: 30px;&#34;&gt;【示例1】“你来的这么晚，让我很郁闷”。这句话其实并没有说出自己的需要，别人可能也会觉得这是在指责自己。可以这么说“你来的这么晚，我很郁闷。因为我想赶上5:00的那班火车”。这样说，也许朋友只会觉得自己不小心办了坏事而自愧。&lt;/p&gt;
+&lt;p style=&#34;padding-left: 30px;&#34;&gt;【示例2】“你嗓门这么大，吓死人了”。这句话其实并没有说出自己的需要，其实你完全没道理说出这样一句可能会“伤人”的话。可以这么说“你大声说话时，我有些烦，因为我需要安静的环境来学习”。&lt;/p&gt;
+&lt;strong&gt;4 请求，&lt;/strong&gt;提出具体的请求。我们需要清楚的表明自己的期待，并且清楚的表达我们无意强人所难。
+&lt;p style=&#34;padding-left: 30px;&#34;&gt;【示例1】“我希望你能尊重我的个人隐私”。这句话并没有很好的说出请求的内容，因为他不够具体，而且有种命令的意味。可以这么说“在进我的房间前，请先敲门好吗？”&lt;/p&gt;
+&lt;hr /&gt;
 &lt;p&gt;最后给出一个非常实际的例子来总结一下“非暴力沟通”的要点。如果你的室友总是在深夜玩游戏，你会怎么劝说他呢？&lt;/p&gt;
 &lt;p&gt;错误示范：“你咋老是在晚上玩电脑呢，烦不烦啊，能不能早点睡觉？”&lt;/p&gt;
-&lt;p&gt;正确的示范：“过去的一周，你有五天晚上都玩游戏玩到了凌晨一点（&lt;!-- raw HTML omitted --&gt;表达观察结果，而不含个人评论&lt;!-- raw HTML omitted --&gt;）。这令我很烦躁（&lt;!-- raw HTML omitted --&gt;表达自己的感受&lt;!-- raw HTML omitted --&gt;），因为我需要有一个安静的睡眠环境（&lt;!-- raw HTML omitted --&gt;说出自己的需要无法得到满足&lt;!-- raw HTML omitted --&gt;）。你能不能每天晚上不要在12点以后玩游戏了呢（&lt;!-- raw HTML omitted --&gt;明确的说出自己的请求&lt;!-- raw HTML omitted --&gt;）？”&lt;/p&gt;
+&lt;p&gt;正确的示范：“过去的一周，你有五天晚上都玩游戏玩到了凌晨一点（&lt;span style=&#34;text-decoration: underline;&#34;&gt;表达观察结果，而不含个人评论&lt;/span&gt;）。这令我很烦躁（&lt;span style=&#34;text-decoration: underline;&#34;&gt;表达自己的感受&lt;/span&gt;），因为我需要有一个安静的睡眠环境（&lt;span style=&#34;text-decoration: underline;&#34;&gt;说出自己的需要无法得到满足&lt;/span&gt;）。你能不能每天晚上不要在12点以后玩游戏了呢（&lt;span style=&#34;text-decoration: underline;&#34;&gt;明确的说出自己的请求&lt;/span&gt;）？”&lt;/p&gt;
 &lt;p&gt;当然，如果这样都无法解决问题，我建议直接调换宿舍或者找辅导员解决问题。&lt;/p&gt;</description>
     </item>
     
@@ -1750,24 +1771,44 @@ Zurich&lt;/p&gt;
       <pubDate>Tue, 30 Oct 2018 00:00:00 +0000</pubDate>
       
       <guid>https://www.dayday.plus/blog/2018-10-30-%E5%81%B6%E9%81%87%E5%85%B0%E5%B7%9E/</guid>
-      <description>&lt;!-- raw HTML omitted --&gt;
+      <description>&lt;h3&gt;我为什么来兰州&lt;/h3&gt;
 &lt;p&gt;和兰州偶遇算得上一种缘分吧。各种阴差阳错让我来到了这座城市，主要目的却只有一个——再考一次GRE和TOEFL。&lt;/p&gt;
 &lt;p&gt;早在一个月前我就有再考一次GRE和TOEFL的打算了。那时我还在加拿大，并且提前订好了渥太华的考位。可谁知，当我风尘仆仆地从蒙特利尔感到渥太华后，在凌晨收到了ETS的邮件——GRE因为台风原因被取消了！而TOEFL则是快回国前考了一次，离心里预期又是一步之遥，只能重考。&lt;/p&gt;
 &lt;p&gt;国外随便注册的GRE和TOEFL考试，来到国内就变得异常紧俏。可能是因为西安高校众多，当我9月下旬查询10月份西安的考位时，竟然全部爆满！退而求其次，便不得不在西安周边的城市考试了。选项其实也不少：兰州、太原、成都、洛阳、绵阳、郑州——多亏了高铁，这些地方基本都在4小时的路程范围内。&lt;/p&gt;
 &lt;p&gt;最初我报的是成都的GRE和兰州的托福，可接近考试兰州又放出了一批GRE考位，为了减少折腾，我就把成都的GRE转考到了兰州。如此以来，26号和28号，三天我要同时面对GRE和TOEFL的洗礼！至于我为什么最初要报兰州和成都的考试呢？嘻嘻，这当然和我爱玩的性格分不开啦。但考虑到毕竟还是考试更重要些，才在最后将两场考试凑在一个城市的。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;h3&gt;来兰州的简要规划&lt;/h3&gt;
+在加拿大独自生活的三个月，确实使我能够更加自信地规划一次旅程了。
 &lt;p&gt;我觉得规划旅行最应该注意的有三点：怎么去，住在哪，想玩什么？&lt;/p&gt;
 &lt;p&gt;怎么去，就是交通了。我自然毫不犹豫的选择高铁，经济实惠、方便快捷。但要注意的是到站之后有没有去市区的车，好在兰州西站就在市区里，公交车非常方便。&lt;/p&gt;
 &lt;p&gt;住在哪，作为一个穷学生的我当然是选择青旅。考虑到GRE考场和托福考场在兰州的不同区（一个靠北、一个靠南），三天的住宿我选择了两家青旅，离考场都在半小时路程之内。在加拿大我使用过booking.com订过旅馆，感觉还不错，因此我继续使用booking.com完成了住宿的预定。我预定青旅的标准很简单：评分高自然是首要之事，评分高的不一定好，但评分低的一定很差！还有就是要住的方便，这也是青旅的很大优势。特别注意的一点是青旅一般都是合住，这个时候我往往会选择合住人数最少的房间。因为我觉得住青旅最恼人的事就是有人大半夜吵闹、或者起得很早之类的，一间房子人越少的话遇到这种情况的机会自然越低。&lt;/p&gt;
 &lt;p&gt;至于去哪里玩，我简单的在马蜂窝上搜索了一下，就列了一下清单~&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;img class=&#34;size-medium wp-image-266 aligncenter&#34; src=&#34;https://dayday.plus/wp-content/uploads/2018/10/IMG_8594_副本-1-268x300.jpg&#34; alt=&#34;&#34; width=&#34;268&#34; height=&#34;300&#34; /&gt;
 &lt;p&gt;名彻全国的兰州牛肉面自然要试一试，而各种兰州小吃可以再正宁路小吃街买到。马踏飞燕、黄河母亲像和中山桥，作为兰州的旅游符号，就如同西安的兵马俑一样，当然也要一睹尊容。而读者杂志则是承载了我的初高中回忆，必然也要走访一番。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;h3&gt;从西安到兰州&lt;/h3&gt;
+[gallery columns=&#34;2&#34; ids=&#34;269,270&#34;]
+&lt;p style=&#34;text-align: center;&#34;&gt;雨后的西安一片晴好，带来了古都冬季少有的蓝天。&lt;/p&gt;
+[gallery columns=&#34;2&#34; ids=&#34;272,274&#34;]
+&lt;p style=&#34;text-align: center;&#34;&gt;一张复兴号高铁票，载着我沿着古丝绸之路，继续向西。&lt;/p&gt;
+[gallery columns=&#34;2&#34; ids=&#34;271,273&#34;]
+&lt;p style=&#34;text-align: center;&#34;&gt;母亲河黄河，滋养了兰州也滋养了全国。&lt;/p&gt;
+[gallery columns=&#34;2&#34; ids=&#34;285,275&#34;]
+&lt;p style=&#34;text-align: center;&#34;&gt;读者杂志社又把我带回了高考前，老旧的中山桥见证了黄河与兰州的悠长故事。&lt;/p&gt;
+[gallery columns=&#34;2&#34; ids=&#34;291,292&#34;]
+&lt;p style=&#34;text-align: center;&#34;&gt;抓紧时间为临时抱佛脚，为考试做准备&lt;/p&gt;
+其实兰州真的是一个土里土气的城市，破旧的市容、混乱的街道，都让人爱不起来。但那条黄河却令我印象深刻。有篇游记里说得好——一条黄河让这座城市活了起来。
 &lt;p&gt;站在中山桥上，放眼望去，宽广的河面上是翻腾的河水。兹时秋分已过，河岸两侧的土山上，树木早已失去了葱翠之色。这里没有了当年课文中学到的纤夫木筏，但几只疾驰的快艇在翻涌的浪上披波而行，依然显得渺小。也许是我习惯了家乡平静的渭河，黄河的水量和湍急大大出乎我的意料。她就像是翻涌的血脉，让你觉得这座城市又是不断拼搏而又悦动的。&lt;/p&gt;
 &lt;p&gt;兴致一来，我用QQ音乐打开了黄河大合唱。这是一首多么富有韵味的歌啊。祖国受到侵略，需要壮士挥血撒泪，但词曲间又充满了欢快与乐观。两岸的高粱变成了宽敞的马路，河边的轻纱帐则变成了市民舞蹈的裙子。黄河母亲像旁，开着大喇叭放声歌唱的市民载歌载舞。要是在其他地方，我们说他扰民还来不及。但在黄河的背景下，这一切又显得如此和谐。沿着河岸，当地人排出几张桌子，沏上绿茶、端几碗酿皮，侃天聊乐，粗糙简陋但质朴纯粹。&lt;/p&gt;
 &lt;p&gt;来自黄土高原边陲的我心生了一种强烈的依附感，这种感觉当然来自于伟大的母亲河。黄河就像是一条纽带，联系着兰州人、北方人和无数炎黄子孙们。也许他们说着不同的方言，有着不同的习俗。但看到黄河，他们有了共同的母亲。那座流淌在他们家乡旁边的河流，不但陪伴着他们、也陪伴了他们的父亲母亲，更陪伴了中华大地几千年。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;h3&gt;费用统计&lt;/h3&gt;
+我特意统计了一下我这次兰州之旅的花费。恩，对于我这样的穷学生还是可以接受的 :-)
+&lt;p style=&#34;text-align: center;&#34;&gt;往返高铁  174.5 * 2 = 349.0&lt;/p&gt;
+&lt;p style=&#34;text-align: center;&#34;&gt;市区内交通  ~10&lt;/p&gt;
+&lt;p style=&#34;text-align: center;&#34;&gt;餐饮 136.5 (原谅我是一个吃货...)&lt;/p&gt;
+&lt;p style=&#34;text-align: center;&#34;&gt;住宿 80 + 55 *2 = 190&lt;/p&gt;
+&lt;p style=&#34;text-align: center;&#34;&gt;其他(零食etc) 20&lt;/p&gt;
+&lt;p style=&#34;text-align: center;&#34;&gt;总计 705.5&lt;/p&gt;
+&lt;h3&gt;最后&lt;/h3&gt;
+因为GRE和TOEFL，我来到了这里。其实还是怪自己平时没有在这上面下狠功夫，不过自我感觉这次考完会和这两门考试彻底分手了。如果让我给学弟学妹建议的话，一定要早点着手并重视英语考试！
 &lt;p&gt;至于兰州，则因为黄河让我极有认同感。我爱西北的一切，也许她荒凉、破败，但那里是生我养我的地方。&lt;/p&gt;
 &lt;p&gt; &lt;/p&gt;
 </description>
@@ -1801,48 +1842,97 @@ Zurich&lt;/p&gt;
       <pubDate>Fri, 14 Sep 2018 00:00:00 +0000</pubDate>
       
       <guid>https://www.dayday.plus/blog/2018-09-14-%E7%95%99%E5%8A%A0%E8%A7%81%E9%97%BB%E4%B9%8B%E4%B8%80%E9%BA%A6%E5%9F%BA%E7%9A%84%E9%82%AE%E4%BB%B6%E7%B3%BB%E7%BB%9F/</guid>
-      <description>&lt;p&gt;&lt;!-- raw HTML omitted --&gt;三年前，我来交通大学报到。除去办理住宿，领军训服之外，最早做的一件事情就是办理了一张属于自己的校园卡。这张校园卡伴随了我大学三年，并将陪我到顺利毕业。有了这张校园卡，就可以畅通无阻的进出图书馆，宿舍楼，实验室；就可以用来在学生超市购物，作为身份验证等等。&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;
-&lt;p&gt;&lt;!-- raw HTML omitted --&gt;在麦基，校园卡当然也极为重要。但比校园卡更加重要的，可能就是学校的邮件系统了。在领到校园卡之前，Registation Office就首先给我分配了一个用自己名字命名的麦基邮箱。与交大存在感极弱的邮箱相比，麦基邮箱起到了校园生活中极其重要的作用。三个月来，我收到了很多来自麦基的“官方邮件”，他们真实的反映了麦基的校园生活。&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;
-&lt;p&gt;&lt;!-- raw HTML omitted --&gt;首先，先看一条麦基校规，明确地指出邮箱的地位。&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
-&lt;p&gt;&lt;!-- raw HTML omitted --&gt;麦基邮箱承担的最重要的作用当然是信息通知。有些通知很常见，有些通知则很有意思。&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;
-&lt;p&gt;&lt;!-- raw HTML omitted --&gt;下图是在18Fall学期开学发给每个学生的邮件。&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
-&lt;p&gt;&lt;!-- raw HTML omitted --&gt;其中介绍了许多新生需要注意的内容，比如&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
-&lt;p&gt;&lt;!-- raw HTML omitted --&gt;下面一封邮件是关于校园安全的。可见麦基对学生安全的关心。&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
-&lt;p&gt;&lt;!-- raw HTML omitted --&gt;Some of the best ways to stay safe on and around campus are to get to know McGill’s &lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;designated, well-lit &lt;!-- raw HTML omitted --&gt;night&lt;!-- raw HTML omitted --&gt; routes&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;, to be cautious about overindulging, and to keep an eye out for the wellbeing of those around you. For a friendly hand getting home safely at the end of the &lt;!-- raw HTML omitted --&gt;night&lt;!-- raw HTML omitted --&gt;, don’t hesitate to contact &lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;WalkSafe&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;at 514-398-2498 or &lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;DriveSafe&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;at 514-398-8040. If you see or experience something that has you concerned, call &lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;McGill Security Services&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt; at 514-398-3000 (for downtown) or 514-398-7777 (on Macdonald campus). For emergencies, call &lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;911&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;. Security Services can also be &lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;contacted&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt; for &lt;!-- raw HTML omitted --&gt;escorts&lt;!-- raw HTML omitted --&gt; on or near the downtown campus outside WalkSafe’s hours.&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;
+      <description>&lt;p&gt;&lt;span style=&#34;font-weight: 400;&#34;&gt;三年前，我来交通大学报到。除去办理住宿，领军训服之外，最早做的一件事情就是办理了一张属于自己的校园卡。这张校园卡伴随了我大学三年，并将陪我到顺利毕业。有了这张校园卡，就可以畅通无阻的进出图书馆，宿舍楼，实验室；就可以用来在学生超市购物，作为身份验证等等。&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;span style=&#34;font-weight: 400;&#34;&gt;在麦基，校园卡当然也极为重要。但比校园卡更加重要的，可能就是学校的邮件系统了。在领到校园卡之前，Registation Office就首先给我分配了一个用自己名字命名的麦基邮箱。与交大存在感极弱的邮箱相比，麦基邮箱起到了校园生活中极其重要的作用。三个月来，我收到了很多来自麦基的“官方邮件”，他们真实的反映了麦基的校园生活。&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;span style=&#34;font-weight: 400;&#34;&gt;首先，先看一条麦基校规，明确地指出邮箱的地位。&lt;/span&gt;&lt;/p&gt;
+&lt;img class=&#34;alignnone wp-image-152&#34; src=&#34;https://dayday.plus/wp-content/uploads/2018/09/2018-09-13_16-59_000234-300x150.png&#34; alt=&#34;&#34; width=&#34;506&#34; height=&#34;253&#34; /&gt;
+&lt;p&gt;&lt;span style=&#34;font-weight: 400;&#34;&gt;麦基邮箱承担的最重要的作用当然是信息通知。有些通知很常见，有些通知则很有意思。&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;span style=&#34;font-weight: 400;&#34;&gt;下图是在18Fall学期开学发给每个学生的邮件。&lt;/span&gt;&lt;/p&gt;
+&lt;img class=&#34;alignnone wp-image-154&#34; src=&#34;https://dayday.plus/wp-content/uploads/2018/09/2018-09-13_17-00_000235-267x300.png&#34; alt=&#34;&#34; width=&#34;497&#34; height=&#34;558&#34; /&gt;
+&lt;p&gt;&lt;span style=&#34;font-weight: 400;&#34;&gt;其中介绍了许多新生需要注意的内容，比如&lt;/span&gt;&lt;/p&gt;
+&lt;ul&gt;
+ 	&lt;li style=&#34;font-weight: 400;&#34;&gt;&lt;span style=&#34;font-weight: 400;&#34;&gt;Top 15 Websites for McGill students&lt;/span&gt;&lt;/li&gt;
+ 	&lt;li style=&#34;font-weight: 400;&#34;&gt;&lt;span style=&#34;font-weight: 400;&#34;&gt;McGill’s new smoking policy&lt;/span&gt;&lt;/li&gt;
+ 	&lt;li style=&#34;font-weight: 400;&#34;&gt;&lt;span style=&#34;font-weight: 400;&#34;&gt;Contact for all things harassment, discrimination&lt;/span&gt;&lt;/li&gt;
+ 	&lt;li style=&#34;font-weight: 400;&#34;&gt;&lt;span style=&#34;font-weight: 400;&#34;&gt;Registration suggestion for SKILL&lt;/span&gt;&lt;/li&gt;
+ 	&lt;li style=&#34;font-weight: 400;&#34;&gt;&lt;span style=&#34;font-weight: 400;&#34;&gt;Leadership Development&lt;/span&gt;&lt;/li&gt;
+ 	&lt;li style=&#34;font-weight: 400;&#34;&gt;&lt;span style=&#34;font-weight: 400;&#34;&gt;…&lt;/span&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;span style=&#34;font-weight: 400;&#34;&gt;如果是一个有心的学生，这些内容应该会有极大的帮助。&lt;/span&gt;
+&lt;p&gt;&lt;span style=&#34;font-weight: 400;&#34;&gt;下面一封邮件是关于校园安全的。可见麦基对学生安全的关心。&lt;/span&gt;&lt;/p&gt;
+&lt;blockquote&gt;关于走夜路：请走学校指定的安全路线。如果还是不放心的话，请联系我们，我们陪行！看见可疑情况，请联系以下人员...
+&lt;p&gt;&lt;span lang=&#34;EN-US&#34;&gt;Some of the best ways to stay safe on and around campus are to get to know McGill’s &lt;/span&gt;&lt;span lang=&#34;EN-US&#34;&gt;designated, well-lit &lt;span id=&#34;0.462776354898615&#34; class=&#34;currentHitHighlight&#34;&gt;night&lt;/span&gt; routes&lt;/span&gt;&lt;span lang=&#34;EN-US&#34;&gt;, to be cautious about overindulging, and to keep an eye out for the wellbeing of those around you. For a friendly hand getting home safely at the end of the &lt;span id=&#34;0.742753235161373&#34; class=&#34;highlight&#34;&gt;night&lt;/span&gt;, don’t hesitate to contact &lt;/span&gt;&lt;b&gt;&lt;span lang=&#34;EN-US&#34;&gt;WalkSafe&lt;/span&gt;&lt;/b&gt;&lt;span lang=&#34;EN-US&#34;&gt;at 514-398-2498 or &lt;/span&gt;&lt;b&gt;&lt;span lang=&#34;EN-US&#34;&gt;DriveSafe&lt;/span&gt;&lt;/b&gt;&lt;span lang=&#34;EN-US&#34;&gt;at 514-398-8040. If you see or experience something that has you concerned, call &lt;/span&gt;&lt;b&gt;&lt;span lang=&#34;EN-US&#34;&gt;McGill Security Services&lt;/span&gt;&lt;/b&gt;&lt;span lang=&#34;EN-US&#34;&gt; at 514-398-3000 (for downtown) or 514-398-7777 (on Macdonald campus). For emergencies, call &lt;/span&gt;&lt;b&gt;&lt;span lang=&#34;EN-US&#34;&gt;911&lt;/span&gt;&lt;/b&gt;&lt;span lang=&#34;EN-US&#34;&gt;. Security Services can also be &lt;/span&gt;&lt;span lang=&#34;EN-US&#34;&gt;contacted&lt;/span&gt;&lt;span lang=&#34;EN-US&#34;&gt; for &lt;span class=&#34;x_MsoHyperlink&#34;&gt;escorts&lt;/span&gt; on or near the downtown campus outside WalkSafe’s hours.&lt;/span&gt;&lt;/blockquote&gt;
 我刚来的时候，临近一桩实验楼发生了一起火灾，下面这封邮件是对这场火灾的描述。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
-&lt;p&gt;Sign up now for RAD, a self-defense course for women taught by McGill Security Services. The one-day basic training workshop is offered to all female students, faculty and staff at a cost of only $20. There will be two courses taught downtown this semester: &lt;!-- raw HTML omitted --&gt;Friday, Sept. 21 (9 a.m. to 5 p.m.) and Friday, Sept. 28 (9 a.m. to 5 p.m.). &lt;!-- raw HTML omitted --&gt;The workshops will take place &lt;!-- raw HTML omitted --&gt;in&lt;!-- raw HTML omitted --&gt; the Activity Room of the McGill sports complex. Once you have signed up, you will receive more &lt;!-- raw HTML omitted --&gt;in&lt;!-- raw HTML omitted --&gt;formation on the course. Get more &lt;!-- raw HTML omitted --&gt;in&lt;!-- raw HTML omitted --&gt;formation and register here.&lt;!-- raw HTML omitted --&gt;
+&lt;blockquote&gt;医学楼发生了火灾，所幸没有伤亡！那里还很危险，现在请别过去。有急事要去的话，请联系我们。感谢帮忙救火的那些人。
+&lt;p class=&#34;x_MsoNormal&#34;&gt;&lt;span lang=&#34;EN-US&#34;&gt;On the evening of July 13, a &lt;span id=&#34;0.23440877314791986&#34; class=&#34;currentHitHighlight&#34;&gt;fire&lt;/span&gt; was reported on the outdoor terrace of the McIntyre Medical Building. Authorities arrived quickly and the &lt;span id=&#34;0.9150160850067648&#34; class=&#34;highlight&#34;&gt;fire&lt;/span&gt; was soon extinguished. No one was injured. We ask that people continue to avoid the area.&lt;/span&gt;&lt;/p&gt;
+&lt;p class=&#34;x_MsoNormal&#34;&gt;&lt;span lang=&#34;EN-US&#34;&gt;McIntyre remains closed until further notice. The damage is being assessed and remediation efforts have been underway since late last night. We continue to work to minimize the impact on research, classes and other operations; faculty, staff and students who work or attend classes in the building will receive further instructions and updates via e-mail.&lt;/span&gt;&lt;/p&gt;
+&lt;p class=&#34;x_MsoNormal&#34;&gt;&lt;span lang=&#34;EN-US&#34;&gt;Requests for entry into the building to attend to urgent research needs must be communicated to the Security Operations Centre at 514-398-3731, and will be evaluated on a case-by-case basis – the first priority will be ensuring the safety of all involved. Additional details will be posted to the McGill website.&lt;/span&gt;&lt;/p&gt;
+&lt;p class=&#34;x_MsoNormal&#34;&gt;&lt;span lang=&#34;EN-US&#34;&gt;Damage appears to be limited to the lower floors and basement on the south side of the building, and resulted largely from water deployed during &lt;span id=&#34;0.7829746188432503&#34; class=&#34;highlight&#34;&gt;fire&lt;/span&gt;fighting efforts. Some research may be affected, but thanks to swift action by &lt;span id=&#34;0.7768939933151204&#34; class=&#34;highlight&#34;&gt;fire&lt;/span&gt;fighters, the rare holdings collection of the Osler Library of the History of Medicine appears to be undamaged. Other library holdings sustained some damage.&lt;/span&gt;&lt;/p&gt;
+&lt;p class=&#34;x_MsoNormal&#34;&gt;&lt;span lang=&#34;EN-US&#34;&gt;I would like to express my gratitude to our front-line Campus Public Safety and Facilities Operations teams and Montreal emergency authorities for their swift intervention.&lt;/span&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+然而，安全问题并非都是显而易见的，下面这封邮件说出了一个很敏感的问题。
+&lt;blockquote&gt;
+&lt;p class=&#34;x_MsoNormal&#34;&gt;麦基极为重视学生安全。去年我们就颁布了关于避免学生和老师之间的“关系”的文件。但还不够！我们现在专门任命了一个人来负责避免这些行为。他的职责就是找出那些被我们忽视的隐患。&lt;/p&gt;
+&lt;p class=&#34;x_MsoNormal&#34;&gt;McGill is committed to providing a learning and working environment for all that is respectful, safe, and &lt;span id=&#34;0.9912566670110128&#34; class=&#34;currentHitHighlight&#34;&gt;in&lt;/span&gt;clusive. Our University’s efforts &lt;span id=&#34;0.8732522253288846&#34; class=&#34;highlight&#34;&gt;in&lt;/span&gt; connection with sexual violence prevention and response are critical to delivering on this commitment.&lt;/p&gt;
+&lt;p class=&#34;x_MsoNormal&#34;&gt;As the fall semester gets underway, I write with an update about these efforts.&lt;/p&gt;
+&lt;p class=&#34;x_MsoNormal&#34;&gt;Last spring, &lt;span id=&#34;0.6771644017388627&#34; class=&#34;highlight&#34;&gt;in&lt;/span&gt; addition to establishing new &lt;u&gt;Guidelines on &lt;span id=&#34;0.766048429031646&#34; class=&#34;highlight&#34;&gt;In&lt;/span&gt;timate Relationships between Teaching Staff and Students&lt;/u&gt;, I announced that McGill would be appointing a Special &lt;span id=&#34;0.34156194403692286&#34; class=&#34;highlight&#34;&gt;In&lt;/span&gt;vestigator charged with &lt;span id=&#34;0.2093069115732662&#34; class=&#34;highlight&#34;&gt;in&lt;/span&gt;vestigating all reports of sexual violence on campus. I am delighted to announce the appointment of&lt;b&gt; Maître Caroline Lemay&lt;/b&gt; to this role. Me Lemay’s appointment was made pursuant to a careful process overseen by a small University committee that &lt;span id=&#34;0.6355825381638982&#34; class=&#34;highlight&#34;&gt;in&lt;/span&gt;cluded representation from the Students’ Society of McGill University (SSMU).&lt;/p&gt;
+&lt;/blockquote&gt;
+当然，我们要掌握一些自救技能...
+&lt;blockquote&gt;女子防身术，原价998，现在只要20刀！
+&lt;p&gt;Sign up now for RAD, a self-defense course for women taught by McGill Security Services. The one-day basic training workshop is offered to all female students, faculty and staff at a cost of only $20. There will be two courses taught downtown this semester: &lt;b&gt;Friday, Sept. 21 (9 a.m. to 5 p.m.) and Friday, Sept. 28 (9 a.m. to 5 p.m.). &lt;/b&gt;The workshops will take place &lt;span id=&#34;0.8001327921341193&#34; class=&#34;highlight&#34;&gt;in&lt;/span&gt; the Activity Room of the McGill sports complex. Once you have signed up, you will receive more &lt;span id=&#34;0.3042468910342524&#34; class=&#34;highlight&#34;&gt;in&lt;/span&gt;formation on the course. Get more &lt;span id=&#34;0.43483014985084956&#34; class=&#34;highlight&#34;&gt;in&lt;/span&gt;formation and register here.&lt;/blockquote&gt;
 以上都是关于安全的通知。麦基的邮件系统还负责很多其他类型的通知。比如，课程的注册确认信，考试确认信，还有一些学习资料的发放。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
-&lt;p&gt;&lt;!-- raw HTML omitted --&gt;Please &lt;!-- raw HTML omitted --&gt;read carefully&lt;!-- raw HTML omitted --&gt; this email &lt;!-- raw HTML omitted --&gt;prior to the start&lt;!-- raw HTML omitted --&gt; of the online test. The online exam activation period is strictly limited; starts this today (before 3:15PM), and ends at exactly 11:00PM on Thursday, August 23. In other words, you have until Thursday evening to complete the online test. Failing to comply will result in the absence of WHMIS 2015 certification.&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;
-&lt;p&gt;&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;In preparation for the online open-book exam&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt; you can study &amp;amp; use the course notes &lt;!-- raw HTML omitted --&gt;attached to this email&lt;!-- raw HTML omitted --&gt;.&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;
+&lt;blockquote&gt;关于考试的重要信息，不认真读就等着挂科吧！看在你复习这么辛苦的份上，给你些江湖救急药！
+&lt;p&gt;&lt;span lang=&#34;EN&#34;&gt;Please &lt;b&gt;read carefully&lt;/b&gt; this email &lt;b&gt;prior to the start&lt;/b&gt; of the online test. The online exam activation period is strictly limited; starts this today (before 3:15PM), and ends at exactly 11:00PM on Thursday, August 23. In other words, you have until Thursday evening to complete the online test. Failing to comply will result in the absence of WHMIS 2015 certification.&lt;/span&gt;&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;&lt;span lang=&#34;EN&#34;&gt;In preparation for the online open-book exam&lt;/span&gt;&lt;/b&gt;&lt;span lang=&#34;EN&#34;&gt; you can study &amp;amp; use the course notes &lt;u&gt;attached to this email&lt;/u&gt;.&lt;/span&gt;&lt;/blockquote&gt;
 还有就是，图书馆愉悦讨论室的确认信。现在交大好像也可以预约图书馆讨论室了。通过这封确认信，你可以方便的取消预约。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;blockquote&gt;图书馆讨论室预约成功！但是累了就在家睡觉吧，点以下链接取消就好。
 &lt;p&gt;The following has been confirmed:
-&lt;!-- raw HTML omitted --&gt;HSSL - RM-07A&lt;!-- raw HTML omitted --&gt;: 7:30pm to 9:00pm Monday, August 20, 2018
+&lt;strong&gt;HSSL - RM-07A&lt;/strong&gt;: 7:30pm to 9:00pm Monday, August 20, 2018
 Directions:
-&lt;!-- raw HTML omitted --&gt;HSSL - RM-07A&lt;!-- raw HTML omitted --&gt;: Redpath Library Building, Main floor
+&lt;strong&gt;HSSL - RM-07A&lt;/strong&gt;: Redpath Library Building, Main floor
 To cancel this booking visit: https://libraryrooms.mcgill.ca/equipment/cancel?id=cs_VpAp2tx&lt;/p&gt;
-&lt;p&gt;McGill Library&lt;!-- raw HTML omitted --&gt;
+&lt;p&gt;McGill Library&lt;/blockquote&gt;
 当然还有一些特别的通知。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;blockquote&gt;报复老师的好机会！XXX教授任期快结束了,到底要不要续约呢？你们来决定，快告诉我你们的想法。
+&lt;p class=&#34;x_MsoNormal&#34;&gt;Professor XXX will end his first five-year term as Dean of the Faculty of Education on June 30, 2019. Pursuant to the University &lt;i&gt;Statutes&lt;/i&gt;, an Advisory Committee to the Principal has been struck with respect to the possible renewal of Professor Rassier’s appointment.&lt;/p&gt;
+&lt;p class=&#34;x_MsoNormal&#34;&gt;The composition of the Committee, which I chair, is as available at: &lt;span class=&#34;x_MsoHyperlink&#34;&gt;https://www.mcgill.ca/secretariat/advisory/dean-faculty-education&lt;/span&gt;&lt;/p&gt;
+&lt;p class=&#34;x_MsoNormal&#34;&gt;In order to assist in its deliberations, the Advisory Committee welcomes any written comments by members of the McGill community with respect to the possible reappointment of Professor XXX as Dean of the Faculty of Education. All comments will be treated in the strictest confidence by the Committee. Comments should be addressed to Professor XXX, Provost and Vice-Principal (Academic), c/o Secretary-General, University Secretariat, James Administration Building, 845 Sherbrooke Street West, Room 313, Montreal, QC H3A 0G4, or by e-mail to: &lt;span class=&#34;x_MsoHyperlink&#34;&gt;advisories@mcgill.ca&lt;/span&gt;.&lt;/p&gt;
+&lt;/blockquote&gt;
+还有校长的亲自来信。
+&lt;blockquote&gt;大家好，我是校长。在我的地盘，大家尽情玩。有啥不开心告诉我，毕竟我能为所欲为，（逃
 &lt;p&gt;I would like to welcome you all to the new academic year. There is a special energy that fills our campuses at the start of the fall semester.  The coming months will be filled with your ideas and projects, and I am excited to learn about them.&lt;/p&gt;
 &lt;p&gt;Even as the semester gets busy, I encourage each of you—whether you are new to McGill or a long-time member of our community—to make time to explore our University and discover everything it has to offer. Whether you are interested in sports or science, music or medicine, there is always something inspiring, thought-provoking or simply fun to do at McGill. Like our wonderful home city of Montreal, McGill’s campuses abound with talented, creative people who are doing amazing things. Please support them.&lt;/p&gt;
-&lt;p&gt;I look forward to our working together as a community. If you have any thoughts to share throughout the year, you can reach me at XXX@mcgill.ca. &lt;!-- raw HTML omitted --&gt;Welcome&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt; back!&lt;!-- raw HTML omitted --&gt;&lt;!-- raw HTML omitted --&gt;
+&lt;p&gt;I look forward to our working together as a community. If you have any thoughts to share throughout the year, you can reach me at XXX@mcgill.ca. &lt;span lang=&#34;FR-CA&#34;&gt;Welcome&lt;/span&gt;&lt;span lang=&#34;FR-CA&#34;&gt; back!&lt;/span&gt;&lt;/blockquote&gt;
 以上皆为玩笑，作为加拿大本科教育第一名校（约等于加拿大的清华北大吧），对于好学生当然有更高的要求和更好的福利。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
-&lt;p&gt;&lt;!-- raw HTML omitted --&gt;MCGILL HONORARY DEGREES&lt;!-- raw HTML omitted --&gt;&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;blockquote&gt;荣誉学位（约等于中国的实验班）：来到这里，只要学不死，就往死里学！生命在于挑战，欢迎加入。
+&lt;p&gt;&lt;strong&gt;MCGILL HONORARY DEGREES&lt;/strong&gt;&lt;/p&gt;
+&lt;p class=&#34;x_MsoNormal&#34;&gt;McGill honorary degrees are awarded to distinguished individuals in recognition of a lifetime of scholarly, scientific or artistic achievement, or for exceptional contribution to the public good through professional or philanthropic activity. Individuals selected to receive an honorary degree will have a record of contribution and accomplishments that positions them to be an inspiration and role model to our students, graduates and our university community, and to enhance the reputation of McGill.&lt;/p&gt;
+&lt;p class=&#34;x_MsoNormal&#34;&gt;Consistent with the primary criteria of excellence of achievement and exceptional contribution, the University may honour individuals whose outstanding contributions to their fields or to society may not yet have been widely recognized, as well as those who have received recognition.&lt;/p&gt;
+&lt;p class=&#34;x_MsoNormal&#34;&gt;Through its recommendations of outstanding individuals, the Committee will endeavor to reflect the intellectual and cultural diversity of the McGill community and the broader communities in Quebec and Canada, as well as the international impact and reach of the University. In order to make it possible for the Committee to achieve this goal, I encourage you to nominate candidates who reflect the diversity of our larger society.&lt;/p&gt;
+&lt;p class=&#34;x_MsoNormal&#34;&gt;The award of an honorary degree is an important statement of recognition and respect from the University to the broader community. It is also an excellent way to build special relationships between our faculties, departments and outstanding individuals who symbolize the best of our institution.&lt;/p&gt;
+&lt;/blockquote&gt;
+对于好学生，奖学金当然是标配。
+&lt;blockquote&gt;
+&lt;p style=&#34;text-align: left;&#34; align=&#34;center&#34;&gt;学霸看过来，这里是你们想要的奖学金信息！免费去哈佛留学，还有留在哈佛的机会（毕竟麦基是哈佛加拿大分校）！对中国文化感兴趣，没问题，欢迎做客清华大学！&lt;/p&gt;
+&lt;p class=&#34;x_MsoNormal&#34; align=&#34;center&#34;&gt;&lt;b&gt;&lt;u&gt;&lt;span lang=&#34;EN-US&#34;&gt;Rhodes Scholarships 2019&lt;/span&gt;&lt;/u&gt;&lt;/b&gt;&lt;/p&gt;
+&lt;p class=&#34;x_MsoNormal&#34;&gt;&lt;span lang=&#34;EN-US&#34;&gt;Students with outstanding intellect, character, leadership, and commitment to service&lt;/span&gt; &lt;span lang=&#34;EN-US&#34;&gt;should consider applying for the Rhodes Scholarship.&lt;/span&gt;&lt;/p&gt;
+&lt;p class=&#34;x_MsoNormal&#34;&gt;&lt;span lang=&#34;EN-US&#34;&gt;Eleven Rhodes Scholarships will be available to Canadian students in the fall of 20&lt;/span&gt;&lt;span lang=&#34;EN-US&#34;&gt;18. These scholarships are tenable at Oxford University and are granted for two years with the possibility of extension for a third year. The winners will be required to commence their studies in October 2019.&lt;/span&gt;&lt;/p&gt;
+&lt;p class=&#34;x_MsoNormal&#34; style=&#34;text-align: center;&#34;&gt;&lt;b&gt;&lt;u&gt;&lt;span lang=&#34;EN-US&#34;&gt;Schwarzman Scholars 2019&lt;/span&gt;&lt;/u&gt;&lt;/b&gt;&lt;/p&gt;
+&lt;p class=&#34;x_MsoNormal&#34;&gt;&lt;span lang=&#34;EN-US&#34;&gt;Schwarzman Scholars&lt;/span&gt;&lt;span lang=&#34;EN-US&#34;&gt;, inspired by the Rhodes scholarship, is a program designed to help future leaders meet the challenges of the 21st century and beyond by preparing them to better understand China’s culture, economy, governance and motivations.&lt;/span&gt;&lt;/p&gt;
+&lt;p class=&#34;x_MsoNormal&#34;&gt;&lt;span lang=&#34;EN-US&#34;&gt;Scholars will study for a fully funded one-year Master’s degree in public policy, international relations, or economics and business at Tsinghua University, one of China’s most prestigious institutes of higher education.&lt;/span&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+除此之外，麦基邮件还有一些其他功能，比如云打印：给特定邮箱发文件就可以去图书馆打印出来。
+&lt;img class=&#34;alignnone size-medium wp-image-162&#34; src=&#34;https://dayday.plus/wp-content/uploads/2018/09/2018-09-13_17-43_000237-300x101.png&#34; alt=&#34;&#34; width=&#34;300&#34; height=&#34;101&#34; /&gt;
 &lt;p&gt;还有发布学生希望的放假信息&amp;hellip;&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;blockquote&gt;魁省大选：关我何事？大选当天所有课程/考试/实验取消，请各位奔走相告。
+&lt;p class=&#34;x_MsoNormal&#34;&gt;Quebec General Elections are taking place on Monday, October 1, 2018. Polls will be open from 9:30 a.m. – 8:00 p.m. Below, you will find important information for both students and staff.&lt;/p&gt;
+&lt;p class=&#34;x_MsoNormal&#34;&gt;&lt;b&gt;&lt;u&gt;Students&lt;/u&gt;&lt;/b&gt;&lt;/p&gt;
+&lt;p class=&#34;x_MsoNormal&#34;&gt;&lt;b&gt;Please be advised that all classes, laboratories and examinations in all Faculties – as well as in the School of Continuing Studies – are cancelled on Monday, October 1, 2018. &lt;/b&gt;This is accordance with Section 306 of the Election Act. Note that students currently engaged in internships or clinical rotations should consult their supervisors and follow the specific requirements of the institution in which they work.&lt;/p&gt;
+&lt;/blockquote&gt;
+这里我想说一个麦基邮箱的贴心功能。就是他真正把所有麦基的学生和老师联系成了一个社区。何以见得？发送邮件时，只要你输入几个字母，他就会联想出相关的学生和教师邮箱。
+&lt;img class=&#34;alignnone size-medium wp-image-164&#34; src=&#34;https://dayday.plus/wp-content/uploads/2018/09/2018-09-13_17-47_000238-206x300.png&#34; alt=&#34;&#34; width=&#34;206&#34; height=&#34;300&#34; /&gt;
 &lt;p&gt; &lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;hr /&gt;
 &lt;p&gt;可见，邮箱真的是渗透到了麦基大学生活的方方面面，有着举足轻重的作用。因为邮箱，同学养成了查邮件的习惯，发邮件当然也就变得理所当然了：在我们实验室里，一些重要信息的发布都是通过邮件列表，这在之后的文章里再说。&lt;/p&gt;
 &lt;p&gt;与麦基相比，交大学生一般没有使用校园邮箱的习惯。我觉得一方面是因为没有校规规定重要的信息需要通过邮件发送，另一方面是交大的邮箱系统真是&amp;hellip;不知道招标给了一个什么不知名的公司做的系统，用起来太扎心了。倒不如学习McGill，直接使用Outlook作为邮箱程序，同时还可以和Office365打包使用，不能更方便。&lt;/p&gt;
 &lt;p&gt;交大的通知一般通过QQ群发布，这也有利有弊。利在方便文件传送与存储，弊在消息容易被刷没，而且有些人因为各种各样的原因并不使用QQ。当然，McGill也有自己的Facebook群组，应该可以解决文件相关的问题，只不过我没有加入，不太清楚罢了。&lt;/p&gt;</description>
@@ -2085,20 +2175,24 @@ To cancel this booking visit: https://libraryrooms.mcgill.ca/equipment/cancel?i
       <pubDate>Fri, 02 Feb 2018 00:00:00 +0000</pubDate>
       
       <guid>https://www.dayday.plus/blog/2018-02-02-%E5%85%B3%E4%BA%8E%E5%A4%A9%E6%89%8D%E5%9C%A8%E5%B7%A6%E7%96%AF%E5%AD%90%E5%9C%A8%E5%8F%B3/</guid>
-      <description>&lt;!-- raw HTML omitted --&gt;
-&lt;!-- raw HTML omitted --&gt;
+      <description>&lt;p style=&#34;text-align: center;&#34;&gt;一&lt;/p&gt;
+&lt;blockquote&gt;你可以想象的出来，跨越时间的看，我们是一个长长的虫子怪物，从床上延伸到大街上，延伸到学校，延伸到公司，延伸到商场，延伸到好多地方。因为我们的动作在每个时间段都是不同的，所以跨越时间来看，我们都是一条条虫子。从某一个时间段开始，到某一个时间段结束。&lt;/blockquote&gt;
+这段近乎疯癫的话出自高铭的作品《天才在左，疯子在右》。其实我读这本书有一些时日了，对具体的细节早已记忆不清。但其中的一些概念，比如“四维虫子”（如第一段所说）、“进化惯性”、“女人星球”等依然印象深刻，初读时带给我的冲击也清晰记得。直到最近，知乎上火热的问题“如何评价《天才在左，疯子在右》一书”才再次将此书拉进了我的视线。
 &lt;p&gt;如果我告诉你这是一个17岁的少年说出来的话，你会相信吗？如果是一个17岁的精神病患者说出来的呢？&lt;/p&gt;
 &lt;p&gt;你也许不会认为一个正常的17岁少年会说出这样的“胡言乱语”，除非有人不怀好意的整蛊、或是过度沉迷某些科学玄幻作品。但如果他是一个精神患者的话你就会将信将疑——潜意识中你已经将那个少数群体与自己对立，认为他们做出一些难以理解的事情不足为奇。&lt;/p&gt;
 &lt;p&gt;遗憾的是，那段话全然出自杜撰——这是这部作品饱受争议的一个原因之一。有的人指责作者刻意杜撰、深化精神病人，企图吸引更多的关注；有的人指出这部作品全然是抄袭一些科幻作品的灵感、扭曲科学事实的“拙劣”之作。可事实真的如此吗？&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;p style=&#34;text-align: center;&#34;&gt;二&lt;/p&gt;
+近些年在一些视频网站（如YouTube）上有一类非常火的视频，他们并无非常的意义，但却频频收获极大的观看量和点击率。一个具体的例子是这样的，人们将一本字典放在液压机和桌子之间，想要看看在液压机的重压下，这本厚重的字典会变成什么样子。
 &lt;p&gt;荣格的心里学理论中有以下阐释：&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;blockquote&gt;人格作为一个整体被称为精神或心灵，精神由意识、个人潜意识（the personal unconscious）和集体潜意识（the collective unconscious）组成，其中集体潜意识是荣格理论的核心概念。它是人类中西发展的整个过程的沉积物。它是“一种不可计数的千百年来人类祖先经验的沉积物，一种每一世纪仅增加极小极少变化和差异的事前社会生活经历的回声”。&lt;/blockquote&gt;
+这类视频的火爆其实恰恰源自人类精神中最基本的“集体潜意识”，也就是一种纯粹的求知欲。因为这种潜意识，人们才会在没有被蛇咬时也会惧怕蛇、没有坠亡的经历时也会出现恐高；因为这种潜意识，人们迫切的想要知道液压机下的厚重词典会变成什么样子；也正因为这种求知欲，人们才会对精神病人群体——社会边缘的少数群体产生极为浓厚的的兴趣。
 &lt;p&gt;那么为什么许多科幻大师的著作不温不火，而《天才在左，疯子在右》却非常有话题性呢？&lt;/p&gt;
 &lt;p&gt;一方面是因为科幻小说本身具有的小众性。有一篇高赞答案颇为引经据典。答案中提到，“四维虫子”其实早在上世纪30年代科幻大师罗伯特·海茵莱的处女座《生命线》中就有所提及、“女人星球”的说法则是近代极端女权分子可以曲解基因学家（如杜克大学的亨廷顿·韦拉德博士）的研究成果，“无论是那一个所谓的精神病人所臆想出来的独特世界，都能在现实中找到理论或文学作品的映射”。&lt;/p&gt;
 &lt;p&gt;可现实是，我们凭什么要求一个普通的读者有如此的知识积累呢？也许对一名科幻爱好者，罗伯特·海茵莱是一名扛鼎的大师，但对于其他读者来说，又有几人听说过他的名字呢？&lt;/p&gt;
 &lt;p&gt;另一方面，现在愈发成熟的网络环境使得这些科学知识的流动渠道极大的增加了。有关机构的调查显示，纸质阅读者的比例已经少于30%。而互联网传播的方式，使得更多以往佶屈聱牙的知识变得触手可及，无疑增加了人们阅读科幻作品的资本。&lt;/p&gt;
 &lt;p&gt;论作品杜撰性，那些科幻大家的作品是有过之而无不及。只不过他们没有机会进入普通人的圈子，得到人们的广泛关注罢了。而《天才在左，疯子在右》则像是一个随便选号却中了彩票大奖的幸运儿，借由现在发达的网络、利用平民化的语言，唤起了人们内心对于未知事物的种子。这颗种子就像草原上的星火，使得广泛存在的“集体潜意识”得到了充分的释放，最终形成了这本书红极一时的客观性结果。&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;p style=&#34;text-align: center;&#34;&gt;三&lt;/p&gt;
+小众心理学认为在小众群体中容易形成一种“少数人拥有到少数人才能拥有”的闭环强化过程，也正是因为这种“小众即独特”的过程建立了我们（指从未接触过相关理论或科幻作品）与相关专家的隔离屏障。也许在我们看来别具一格的新奇作品，在那些有着广泛阅读积淀和知识水平的人眼中就是东拼西凑、矫揉造作。同时，因为更多人的关注会引起“小众性”的缺失，也在一定程度上引起了一些“圈内”人士的反感。
 &lt;p&gt;事实上，我们看到排名靠前的回答，往往是有着较多相关作品阅读经历的“专家”，这些“专家”为了维护自身的独特性，产生了这样的“小众即独特”心里，也极易产生一种排外感。他们认为，这部作品名不副实，被过誉了，便自然产生了一种反感心里。&lt;/p&gt;
 &lt;p&gt;类似的现象并不少见。有人将近期安徽卫视将bilibili用户“bing咸鱼光君”的“鬼畜”视频定义为“邪典视频”的行为称作“亚文化与主流文化的战争”就说明了这一点。“鬼畜”视频作为一种亚文化存在体，有着自己的圈子和较强的排他性，受到主流文化的批驳自然就引起了巨大不满。其实了解“鬼畜”文化的人都知道，这种视频和“邪典视频”其实有着本质差别。“邪典视频”是动画制作公司制作的包装成血腥暴力或软色情的内容，而鬼畜视频则单纯的指“通过视频剪辑，用频率极高的重复画面或声音组合而成的视频”。面对这样的“误解”，一些bilibili用户用嘲讽、唾弃、甚至谩骂的方式回应，可见一种这种“小众”引起的闭环强化过程会引起多大的影响。&lt;/p&gt;
 &lt;p&gt;或许这只是一部平凡的作品，并不需要引起我们如此大的反响。对待看似真实实则杜撰的内容，看似“抄袭”的内容，我们如果能怀着一颗平常的心去阅读，寻找属于我们自己的启发或许才是最为明智的选择吧。&lt;/p&gt;
@@ -2149,14 +2243,17 @@ To cancel this booking visit: https://libraryrooms.mcgill.ca/equipment/cancel?i
       <pubDate>Wed, 01 Nov 2017 00:00:00 +0000</pubDate>
       
       <guid>https://www.dayday.plus/blog/2017-11-01-%E5%81%B7%E5%BE%97%E6%B5%AE%E7%94%9F%E5%8D%8A%E6%97%B6%E9%97%B2/</guid>
-      <description>&lt;!-- raw HTML omitted --&gt;
+      <description>&lt;blockquote&gt;青苔石道匆匆过，雨纱乐帷半时闲。
+凡人做尽千古事，暖去寒来又一年。&lt;/blockquote&gt;
+一场秋雨一场寒。
 &lt;p&gt;不经意间，古都早已黄叶零落，阴冷绵长的冬天迫近了。人们习惯性地将衣服紧了紧、步伐也愈发紧凑：没有谁愿意在这灰蒙压抑的气氛中驻足。&lt;/p&gt;
 &lt;p&gt;我大抵也没什么不同。就像来来往往的路人，在尚未适应的寒冷中揪心着必须要完成的事。戴上耳机，在校园里不长不短的路途中，耳边悠扬婉转的音乐便是生活中优雅的慰藉。&lt;/p&gt;
 &lt;p&gt;忙碌——这是最近一个月我日常的生活写照。相比大一大二，必修课程少了许多，但其他事情却接二连三的涌了上来。关于出国考试的准备、关于科研背景的提升、关于自己的兴趣爱好，我从未感到如此的应接不暇。时间仿佛也插上了翅膀，飞一样地流逝，怎么安排都嫌少。&lt;/p&gt;
 &lt;p&gt;校园里坑坑洼洼的路，让我不得不低着头躲避大大小小的水坑。快要走到图书馆时，长时间盯着地面的我抬起头，兀然发现今天的秋雨竟然有些别致。阴沉萧瑟的气候里，如纱似烟般的秋雨多了几分柔情。自己骨子里文人的想象电光火石般迸发出来——身处隐约的薄纱之中，耳边环绕着悠扬动人的乐曲，我自己仿佛和周围的环境隔离开来，进入了一个缥缈的异世界。&lt;/p&gt;
 &lt;p&gt;这座城市又名长安。几千年时间的纹刻，让这里的每一块青石板、每一面土坯墙都像是世故的老者，肚子里藏着不为人知道的故事。那时秋天的长安是什么样子呢？他们的会不会遥望渭水秋景吟诗作对，还是像现在的我们一样忙忙碌碌无暇顾及呢？他们在夜晚会不会卧在点着蜡烛的房子里说说笑笑？那时长安的某个角落会不会也有一个寒门学子也在夜中埋头苦读呢？&lt;/p&gt;
 &lt;p&gt;我突然想要逃离这样忙忙碌碌的生活，想要单纯的去旁边园子里散散散步。对自己而言重要的一切——成绩、前途——此刻也黯然失色。我不自觉地吟起自己最钟爱的那首词：&lt;/p&gt;
-&lt;!-- raw HTML omitted --&gt;
+&lt;blockquote&gt;滚滚长江东逝水，浪花淘尽英雄。 是非成败转头空，青山依旧在，几度夕阳红。 白发渔樵江渚上，惯看秋月春风。 一壶浊酒喜相逢，古今多少事，都付笑谈中。&lt;/blockquote&gt;
+豪杰布衣，最终都归为尘土。是非成败，总会被时间消散。无事可喜，无事可忧，看淡后莫非笑谈。也许自己本不该有太多挂念，也许自己可以更加潇洒。“尽人事，知天命”：就像我之前写的诗，“做风尘仆仆的骑士，漂泊在世界的边角，只要能留下一个蹒跚背影”——这样我便满足……
 &lt;p&gt;就像西安善变的天气，这种感觉终究是“电光火石”。想想今天的尚未完成的“Todo List”，我最终还是打消了去旁边花园散步的念头，走进了图书馆。在图书馆里，忘不掉那种感觉的我，写下了题记中的小诗。&lt;/p&gt;
 &lt;p&gt;多亏了垮掉的校园网——原本打算回到宿舍后看一看《自控》视频的。正因为如此，才突然多了一块计划之外的空闲时间，才得以偷得浮生半时闲。&lt;/p&gt;
 &lt;p&gt;写下这篇文章真的是一个非常轻松的过程。耳边放着舒缓的音乐，长时间练成的打字技巧和输入法通过四十多万字积累的的拼写习惯，使得我甚至可以闭上眼睛打字而不必担心出错。从忙忙碌碌中解脱出来，从事一件“任务计划”之外的事情，现在看来竟然也不是一件简单的事情，但着实惬意且珍贵。&lt;/p&gt;
@@ -2212,18 +2309,18 @@ To cancel this booking visit: https://libraryrooms.mcgill.ca/equipment/cancel?i
       <description>&lt;p&gt;我时常为自己喜欢写作而感到庆幸，并“自夸”地将其称为一种爱好。它不像学习或其他那些功利性的活动&amp;ndash;非要挣个出人头地，而是只要弄出些笔墨就可以自我满足。钟表的时针滴滴答答地迈过了一点&amp;ndash;现在依然算是中秋之夜。就着写字台上台灯发出的微黄灯光，我不自觉地敲击着电脑键盘，一种写作的欲望便冲上心头。&lt;/p&gt;
 &lt;p&gt;写些什么呢？思考之余，我会漫无目的的打开一个文件夹、点开其中Word文档，撇两眼后再关掉。确实惊讶于自己写过这么多东西，其中不乏11、12年的“陈年旧物”，但更多的是个人网站开通后所写的各种“残次品”。写多了，便养成了习惯。不再拘泥于围绕中心主题的“高考作文”式写作，而是任笔锋信马由缰。某个特定时刻自己想法——喜爱什么、憎恶什么、渴求什么，对某些事、某本书、某部电影的零碎想法，甚至是自己随意构思的小说情节、经历的一个梦、虚无缥缈的幻想，都会随意的记录下来。他们往往是一些片段，要么集中在一篇Word文档里杂乱无章地罗列着，要么被自动命名为“新建Word文档1、2、3、4…”躺在硬盘的角落。&lt;/p&gt;
 &lt;p&gt;零落的“碎片”，不就是一个个真真切切的、曾经的自己吗？同自己的偶遇，往往蕴含异常的欣喜。这时，我偶然发现自己曾经的一篇短文。&lt;/p&gt;
-&lt;p&gt;&lt;!-- raw HTML omitted --&gt; 北半球的孤单（写于游大唐芙蓉园之后）&lt;/p&gt;
+&lt;p&gt;&lt;i&gt; 北半球的孤单（写于游大唐芙蓉园之后）&lt;/p&gt;
 &lt;p&gt;2016.03.06&lt;/p&gt;
 &lt;p&gt;这是一种飘忽，一种无奈。&lt;/p&gt;
 &lt;p&gt;前一秒钟还是双目炯炯对着现实，后一秒种就双目对着无知的茫然。目的在旋转坠落，洒下星星点点的时间盲点，我囚着头，佝偻在桌前，做着大家都在做的事。我不知道我该去哪，只是想走着，不要停。花花屏幕闪过文字和图片，我又一次拉下刷新，上提翻页，完全是固定的摆动指头，大脑已经僵硬。&lt;/p&gt;
 &lt;p&gt;脚步不听使唤，我被迫走向漆黑的夜。耳边是北半球的孤单，眼前是微光绰影下的小道。这种感觉很慢很慢，像是在夜幕里不舍要成永恒。影子变大变小，行人三两走过，头抬头落，上一秒你在想什么都被徐风带过，你观察着现在，像是刻意。&lt;/p&gt;
 &lt;p&gt;黑夜是光华的沉淀和归宿，像一个敢于遁世的智者，用灵魂搏击着、滋润着精神和生命。我多么希望林子里可以传来幽幽笛声，扬着忧郁中镶着欢快的调子，让我可以循声走去。眼睛被蒙纱，界限被冲破，思想却无边。你不知是什么，不知为什么，但你知道它很伟大，并且带给你从未有过的愉快。&lt;/p&gt;
 &lt;p&gt;我成了妖魔，成了恶灵。林子的尽头，人声又繁。举目四见的光斑弥红，张牙舞爪的射向我的瞳孔，吞噬了明月繁星，给我戴上了镣铐枷锁。但我笑笑，不止止因为我不再怯弱。&lt;/p&gt;
-&lt;p&gt;&lt;!-- raw HTML omitted --&gt; 　　我的记忆瞬间回到了那个初春。&lt;/p&gt;
+&lt;p&gt;&lt;/i&gt; 　　我的记忆瞬间回到了那个初春。&lt;/p&gt;
 &lt;p&gt;就像我现在一直在单曲循环着《千本樱》一样。那时我的手机里循环播放着欧得洋的歌曲——《孤单北半球》。歌词中写到：&lt;/p&gt;
-&lt;p&gt;&lt;!-- raw HTML omitted --&gt; 别怕我们在地球的两端，&lt;/p&gt;
+&lt;p&gt;&lt;i&gt; 别怕我们在地球的两端，&lt;/p&gt;
 &lt;p&gt;世界再大两颗真心就能互相取暖。&lt;/p&gt;
-&lt;p&gt;&lt;!-- raw HTML omitted --&gt; 我感到异常的落寞与寒冷。是的，因为那个女孩。在和哥们潇洒玩回来的时候，独自坐在图书馆的桌子上，自己头疼欲裂。记得非常清楚，对面的学生一丝不苟地画着工图作业，教室里寂静无声。莫名的压力和松懈向我袭来，我什么都不相干。终于决定在北花园里走走。&lt;/p&gt;
+&lt;p&gt;&lt;/i&gt; 我感到异常的落寞与寒冷。是的，因为那个女孩。在和哥们潇洒玩回来的时候，独自坐在图书馆的桌子上，自己头疼欲裂。记得非常清楚，对面的学生一丝不苟地画着工图作业，教室里寂静无声。莫名的压力和松懈向我袭来，我什么都不相干。终于决定在北花园里走走。&lt;/p&gt;
 &lt;p&gt;初春夜里的风依然寒冷，却格外提神。白日里甚为喧嚣的北花园此时格外寂静，我放空了大脑，漫无目的的在黑夜中穿行。忽然想听到那笛声、遇见清晨在这里吹笛子的那个女孩，但黑夜里能预见什么呢？除了自己被不断拉长和挤压的黑影，丑陋万分。两三个擦肩而过的行人，与我无干。孤单的北半球，孤单的我，没有地球“这边”的温暖。&lt;/p&gt;
 &lt;p&gt;回到今夜，我又打开了那首熟悉的歌。果然自己还是含羞而矫情啊，就像红着脸的姑娘扭捏着身体，不好意思地跑到纱巾后面，欲遮还羞地露着半边脸。果然还是不好意思再写下去了，但总有一天我会把他补完的吧，我想。就像刚刚高中毕业的我畏惧回忆那段“黑暗时光”，但现在却时常在梦中忆起那样。&lt;/p&gt;
 &lt;p&gt;从那时开始，我不断地写一些东西。并且开通了博客之后，又迫不及待的将文章放在网上。尽管观者寥寥、在意着寥寥，但于我又何妨呢？这种将所读所想写下来的感觉只有经历者才能有所体悟、那种与曾经的自己精神重逢的感动只有经历之人才能为之沉醉。&lt;/p&gt;
